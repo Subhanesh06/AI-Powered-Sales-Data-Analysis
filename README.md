@@ -41,17 +41,21 @@ An end-to-end sales analytics project that transforms raw sales data into action
 - Strengthen sales strategies in the South region.
 - Improve Corporate customer retention.
 
-## Project Structure
-```text
 AI-Powered-Sales-Data-Analysis/
 │
 ├── dataset/
 ├── python/
+├── sql/
+│   └── sales_queries.sql
 ├── outputs/
-│   └── charts/
+│   ├── charts/
+│   ├── cleaned_sales_data.csv
+│   ├── top_products.csv
+│   └── discount_analysis.csv
+├── Sales_Analysis_Dashboard.pbix
+├── requirements.txt
 ├── README.md
-└── Sales_Analysis_Dashboard.pbix
-```
+└── .gitignore
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, combining data cleaning, SQL analysis, interactive visualization, and Generative AI-assisted business recommendations to support data-driven decision-making.
