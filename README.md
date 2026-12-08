@@ -59,3 +59,7 @@ AI-Powered-Sales-Data-Analysis/
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, combining data cleaning, SQL analysis, interactive visualization, and Generative AI-assisted business recommendations to support data-driven decision-making.
+
+## Power BI Dashboard
+
+![Sales Analysis Dashboard](outputs/dashboard.png)
