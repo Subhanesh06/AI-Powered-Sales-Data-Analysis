@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,unit_price,unit_cost
+PROD001,Home & Kitchen Product 001,Home & Kitchen,Appliances,28117.5,17880.69
+PROD002,Home & Kitchen Product 002,Home & Kitchen,Kitchenware,35866.7,17366.91
+PROD003,Fashion Product 003,Fashion,Accessories,325.7,148.7
+PROD004,Home & Kitchen Product 004,Home & Kitchen,Furniture,27497.61,15458.25
+PROD005,Electronics Product 005,Electronics,Computers,71801.73,49037.28
+PROD006,Beauty Product 006,Beauty,Skincare,989.65,478.25
+PROD007,Electronics Product 007,Electronics,Accessories,74452.19,48846.75
+PROD008,Fashion Product 008,Fashion,Footwear,8686.42,3321.08
+PROD009,Electronics Product 009,Electronics,Computers,74166.81,57562.04
+PROD010,Electronics Product 010,Electronics,Computers,61885.54,41564.57
+PROD011,Sports Product 011,Sports,Outdoor,19134.76,8426.77
+PROD012,Electronics Product 012,Electronics,Accessories,42663.97,24024.69
+PROD013,Sports Product 013,Sports,Fitness,9787.91,5407.82
+PROD014,Sports Product 014,Sports,Fitness,3679.59,2371.77
+PROD015,Beauty Product 015,Beauty,Haircare,5311.55,2559.36
+PROD016,Sports Product 016,Sports,Sportswear,17657.46,9280.75
+PROD017,Fashion Product 017,Fashion,Footwear,3501.07,2237.46
+PROD018,Beauty Product 018,Beauty,Personal Care,6467.66,2208.41
+PROD019,Sports Product 019,Sports,Outdoor,6153.53,3756.41
+PROD020,Sports Product 020,Sports,Sportswear,12743.52,5865.42
+PROD021,Home & Kitchen Product 021,Home & Kitchen,Furniture,34408.91,24993.17
+PROD022,Fashion Product 022,Fashion,Footwear,6195.55,3458.94
+PROD023,Electronics Product 023,Electronics,Computers,60981.61,42797.85
+PROD024,Sports Product 024,Sports,Sportswear,18867.8,11566.66
+PROD025,Sports Product 025,Sports,Fitness,5897.08,3857.81
+PROD026,Sports Product 026,Sports,Fitness,2352.79,1209.95
+PROD027,Electronics Product 027,Electronics,Mobiles,16392.24,12335.98
+PROD028,Home & Kitchen Product 028,Home & Kitchen,Furniture,34248.67,16916.39
+PROD029,Home & Kitchen Product 029,Home & Kitchen,Appliances,10399.04,6367.87
+PROD030,Beauty Product 030,Beauty,Personal Care,954.47,534.9
+PROD031,Sports Product 031,Sports,Sportswear,17330.62,10792.19
+PROD032,Beauty Product 032,Beauty,Personal Care,2015.12,1078.68
+PROD033,Home & Kitchen Product 033,Home & Kitchen,Appliances,34723.57,16115.0
+PROD034,Beauty Product 034,Beauty,Personal Care,3420.04,1834.62
+PROD035,Home & Kitchen Product 035,Home & Kitchen,Kitchenware,48300.2,22514.69
+PROD036,Home & Kitchen Product 036,Home & Kitchen,Appliances,10353.59,7357.83
+PROD037,Fashion Product 037,Fashion,Accessories,10964.39,6155.28
+PROD038,Home & Kitchen Product 038,Home & Kitchen,Kitchenware,37816.61,23218.81
+PROD039,Fashion Product 039,Fashion,Footwear,9380.92,5997.1
+PROD040,Beauty Product 040,Beauty,Skincare,1542.79,778.8
+PROD041,Fashion Product 041,Fashion,Clothing,8900.43,3433.84
+PROD042,Beauty Product 042,Beauty,Skincare,2341.03,887.89
+PROD043,Sports Product 043,Sports,Outdoor,16958.78,6812.23
+PROD044,Fashion Product 044,Fashion,Accessories,767.3,482.32
+PROD045,Electronics Product 045,Electronics,Computers,62006.05,44572.99
+PROD046,Home & Kitchen Product 046,Home & Kitchen,Appliances,24654.91,15330.5
+PROD047,Electronics Product 047,Electronics,Mobiles,62830.5,39949.01
+PROD048,Fashion Product 048,Fashion,Clothing,6391.09,3744.4
+PROD049,Beauty Product 049,Beauty,Haircare,4413.18,1858.06
+PROD050,Fashion Product 050,Fashion,Footwear,10635.74,5839.02
+PROD051,Home & Kitchen Product 051,Home & Kitchen,Kitchenware,14855.32,10920.03
+PROD052,Sports Product 052,Sports,Sportswear,9628.43,5472.8
+PROD053,Electronics Product 053,Electronics,Mobiles,9620.4,6189.98
+PROD054,Sports Product 054,Sports,Fitness,18392.49,8702.37
+PROD055,Home & Kitchen Product 055,Home & Kitchen,Furniture,19223.29,13242.19
+PROD056,Beauty Product 056,Beauty,Skincare,2164.24,1119.33
+PROD057,Sports Product 057,Sports,Sportswear,16486.65,8449.2
+PROD058,Beauty Product 058,Beauty,Personal Care,3971.42,1544.61
+PROD059,Fashion Product 059,Fashion,Clothing,4047.66,1516.67
+PROD060,Fashion Product 060,Fashion,Accessories,11668.06,6790.76
+PROD061,Electronics Product 061,Electronics,Computers,50341.18,30552.62
+PROD062,Fashion Product 062,Fashion,Clothing,10419.93,4973.05
+PROD063,Fashion Product 063,Fashion,Accessories,6591.72,3696.79
+PROD064,Beauty Product 064,Beauty,Personal Care,5225.51,3040.86
+PROD065,Fashion Product 065,Fashion,Clothing,577.91,326.55
+PROD066,Electronics Product 066,Electronics,Accessories,6323.22,3781.65
+PROD067,Sports Product 067,Sports,Outdoor,1641.23,1061.03
+PROD068,Beauty Product 068,Beauty,Haircare,3196.06,1563.08
+PROD069,Home & Kitchen Product 069,Home & Kitchen,Kitchenware,1090.33,710.88
+PROD070,Electronics Product 070,Electronics,Computers,51493.11,36918.21
+PROD071,Sports Product 071,Sports,Outdoor,1148.96,751.97
+PROD072,Sports Product 072,Sports,Outdoor,2346.18,1492.33
+PROD073,Sports Product 073,Sports,Outdoor,1958.48,1233.02
+PROD074,Beauty Product 074,Beauty,Haircare,3251.64,1620.02
+PROD075,Fashion Product 075,Fashion,Footwear,6541.57,2557.19
+PROD076,Sports Product 076,Sports,Outdoor,6075.82,3586.03
+PROD077,Home & Kitchen Product 077,Home & Kitchen,Kitchenware,47880.23,21706.27
+PROD078,Fashion Product 078,Fashion,Accessories,1741.85,612.28
+PROD079,Beauty Product 079,Beauty,Haircare,4366.64,2550.53
+PROD080,Fashion Product 080,Fashion,Footwear,9055.07,5623.78
+PROD081,Fashion Product 081,Fashion,Accessories,5128.06,2788.53
+PROD082,Fashion Product 082,Fashion,Footwear,2183.17,908.71
+PROD083,Fashion Product 083,Fashion,Accessories,1641.08,904.72
+PROD084,Electronics Product 084,Electronics,Computers,68185.32,54666.89
+PROD085,Beauty Product 085,Beauty,Personal Care,5210.69,1677.55
+PROD086,Electronics Product 086,Electronics,Computers,20429.67,12325.28
+PROD087,Beauty Product 087,Beauty,Personal Care,7619.59,3102.25
+PROD088,Fashion Product 088,Fashion,Clothing,1470.53,787.99
+PROD089,Home & Kitchen Product 089,Home & Kitchen,Kitchenware,24421.6,13395.34
+PROD090,Home & Kitchen Product 090,Home & Kitchen,Kitchenware,34749.54,17225.99
+PROD091,Home & Kitchen Product 091,Home & Kitchen,Furniture,40433.06,29823.33
+PROD092,Electronics Product 092,Electronics,Computers,25400.58,19358.5
+PROD093,Beauty Product 093,Beauty,Personal Care,2321.94,946.99
+PROD094,Home & Kitchen Product 094,Home & Kitchen,Appliances,43924.82,25865.33
+PROD095,Home & Kitchen Product 095,Home & Kitchen,Kitchenware,24476.83,11813.74
+PROD096,Sports Product 096,Sports,Fitness,1868.98,904.93
+PROD097,Sports Product 097,Sports,Sportswear,4129.53,2560.57
+PROD098,Electronics Product 098,Electronics,Computers,58330.32,46131.61
+PROD099,Electronics Product 099,Electronics,Computers,65105.07,45983.92
+PROD100,Fashion Product 100,Fashion,Accessories,10903.75,5620.65

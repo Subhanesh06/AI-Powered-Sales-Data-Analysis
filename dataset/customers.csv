@@ -1,0 +1,1001 @@
+customer_id,customer_name,email,city,state,region,signup_date,customer_segment
+CUST0001,Rahul Sharma,rahul.sharma1@example.com,Bhubaneswar,Odisha,East,2023-07-18,Consumer
+CUST0002,Sneha Nadar,sneha.nadar2@example.com,Bhubaneswar,Odisha,East,2022-07-29,Small Business
+CUST0003,Pooja Patel,pooja.patel3@example.com,Kochi,Kerala,South,2024-05-14,Consumer
+CUST0004,Aarav Patel,aarav.patel4@example.com,Delhi,Delhi,North,2023-04-22,Small Business
+CUST0005,Nikhil Sharma,nikhil.sharma5@example.com,Hyderabad,Telangana,South,2023-02-12,Small Business
+CUST0006,Pooja Reddy,pooja.reddy6@example.com,Delhi,Delhi,North,2024-07-08,Small Business
+CUST0007,Neha Das,neha.das7@example.com,Mumbai,Maharashtra,West,2022-11-23,Small Business
+CUST0008,Meera Mehta,meera.mehta8@example.com,Jaipur,Rajasthan,North,2022-11-15,Consumer
+CUST0009,Vikram Patel,vikram.patel9@example.com,Pune,Maharashtra,West,2024-02-18,Consumer
+CUST0010,Karan Rao,karan.rao10@example.com,Lucknow,Uttar Pradesh,North,2023-06-26,Consumer
+CUST0011,Aisha Gupta,aisha.gupta11@example.com,Pune,Maharashtra,West,2024-02-15,Consumer
+CUST0012,Pooja Singh,pooja.singh12@example.com,Kolkata,West Bengal,East,2024-01-11,Small Business
+CUST0013,Ananya Nair,ananya.nair13@example.com,Pune,Maharashtra,West,2022-04-04,Small Business
+CUST0014,Sneha Das,sneha.das14@example.com,Jaipur,Rajasthan,North,2022-06-13,Consumer
+CUST0015,Rahul Reddy,rahul.reddy15@example.com,Jaipur,Rajasthan,North,2024-07-17,Small Business
+CUST0016,Karan Nadar,karan.nadar16@example.com,Lucknow,Uttar Pradesh,North,2023-12-29,Consumer
+CUST0017,Neha Nair,neha.nair17@example.com,Kolkata,West Bengal,East,2022-05-27,Small Business
+CUST0018,Priya Gupta,priya.gupta18@example.com,Bhubaneswar,Odisha,East,2023-05-17,Consumer
+CUST0019,Aisha Reddy,aisha.reddy19@example.com,Jaipur,Rajasthan,North,2025-02-14,Consumer
+CUST0020,Vikram Rao,vikram.rao20@example.com,Mumbai,Maharashtra,West,2023-04-15,Consumer
+CUST0021,Vikram Reddy,vikram.reddy21@example.com,Jaipur,Rajasthan,North,2022-05-16,Consumer
+CUST0022,Riya Verma,riya.verma22@example.com,Bhubaneswar,Odisha,East,2023-10-07,Consumer
+CUST0023,Sanjay Reddy,sanjay.reddy23@example.com,Kolkata,West Bengal,East,2024-07-28,Consumer
+CUST0024,Neha Nadar,neha.nadar24@example.com,Delhi,Delhi,North,2025-02-23,Small Business
+CUST0025,Neha Nair,neha.nair25@example.com,Kochi,Kerala,South,2024-05-27,Small Business
+CUST0026,Ishita Mehta,ishita.mehta26@example.com,Delhi,Delhi,North,2022-10-11,Small Business
+CUST0027,Sanjay Patel,sanjay.patel27@example.com,Mumbai,Maharashtra,West,2022-08-13,Consumer
+CUST0028,Priya Das,priya.das28@example.com,Kolkata,West Bengal,East,2024-05-14,Small Business
+CUST0029,Arjun Reddy,arjun.reddy29@example.com,Bengaluru,Karnataka,South,2024-08-16,Small Business
+CUST0030,Neha Gupta,neha.gupta30@example.com,Mumbai,Maharashtra,West,2022-08-23,Small Business
+CUST0031,Pooja Das,pooja.das31@example.com,Jaipur,Rajasthan,North,2023-11-28,Consumer
+CUST0032,Kavya Reddy,kavya.reddy32@example.com,Nagpur,Maharashtra,West,2024-07-18,Consumer
+CUST0033,Neha Gupta,neha.gupta33@example.com,Nagpur,Maharashtra,West,2024-11-05,Consumer
+CUST0034,Kavya Rao,kavya.rao34@example.com,Kolkata,West Bengal,East,2024-11-05,Small Business
+CUST0035,Ananya Nadar,ananya.nadar35@example.com,Lucknow,Uttar Pradesh,North,2022-11-27,Small Business
+CUST0036,Varun Verma,varun.verma36@example.com,Mumbai,Maharashtra,West,2023-10-26,Corporate
+CUST0037,Aarav Patel,aarav.patel37@example.com,Lucknow,Uttar Pradesh,North,2023-09-22,Consumer
+CUST0038,Aditya Kumar,aditya.kumar38@example.com,Kochi,Kerala,South,2022-06-11,Consumer
+CUST0039,Sanjay Rao,sanjay.rao39@example.com,Pune,Maharashtra,West,2024-12-26,Consumer
+CUST0040,Rohan Desai,rohan.desai40@example.com,Chennai,Tamil Nadu,South,2025-01-30,Consumer
+CUST0041,Neha Gupta,neha.gupta41@example.com,Kochi,Kerala,South,2024-05-16,Consumer
+CUST0042,Pooja Das,pooja.das42@example.com,Bhubaneswar,Odisha,East,2023-02-16,Small Business
+CUST0043,Kavya Reddy,kavya.reddy43@example.com,Kolkata,West Bengal,East,2024-02-04,Corporate
+CUST0044,Varun Iyer,varun.iyer44@example.com,Pune,Maharashtra,West,2023-05-23,Consumer
+CUST0045,Arjun Mehta,arjun.mehta45@example.com,Mumbai,Maharashtra,West,2025-02-08,Consumer
+CUST0046,Riya Kumar,riya.kumar46@example.com,Mumbai,Maharashtra,West,2022-05-26,Small Business
+CUST0047,Aditya Kumar,aditya.kumar47@example.com,Pune,Maharashtra,West,2022-03-06,Corporate
+CUST0048,Arjun Gupta,arjun.gupta48@example.com,Delhi,Delhi,North,2023-07-25,Small Business
+CUST0049,Sanjay Kumar,sanjay.kumar49@example.com,Hyderabad,Telangana,South,2022-09-28,Small Business
+CUST0050,Riya Joshi,riya.joshi50@example.com,Chennai,Tamil Nadu,South,2023-05-13,Corporate
+CUST0051,Meera Kumar,meera.kumar51@example.com,Pune,Maharashtra,West,2022-07-18,Small Business
+CUST0052,Meera Mehta,meera.mehta52@example.com,Bengaluru,Karnataka,South,2024-04-21,Corporate
+CUST0053,Aditya Desai,aditya.desai53@example.com,Kolkata,West Bengal,East,2022-07-21,Consumer
+CUST0054,Ishita Nair,ishita.nair54@example.com,Lucknow,Uttar Pradesh,North,2022-08-12,Consumer
+CUST0055,Ananya Kumar,ananya.kumar55@example.com,Hyderabad,Telangana,South,2024-07-07,Consumer
+CUST0056,Meera Nadar,meera.nadar56@example.com,Jaipur,Rajasthan,North,2024-08-05,Consumer
+CUST0057,Arjun Iyer,arjun.iyer57@example.com,Hyderabad,Telangana,South,2022-07-20,Consumer
+CUST0058,Pooja Rao,pooja.rao58@example.com,Mumbai,Maharashtra,West,2022-07-11,Consumer
+CUST0059,Priya Reddy,priya.reddy59@example.com,Chennai,Tamil Nadu,South,2024-09-12,Consumer
+CUST0060,Ishita Verma,ishita.verma60@example.com,Mumbai,Maharashtra,West,2022-12-04,Corporate
+CUST0061,Aarav Reddy,aarav.reddy61@example.com,Jaipur,Rajasthan,North,2024-07-20,Corporate
+CUST0062,Meera Nair,meera.nair62@example.com,Bhubaneswar,Odisha,East,2025-02-12,Small Business
+CUST0063,Sanjay Nadar,sanjay.nadar63@example.com,Delhi,Delhi,North,2023-08-31,Consumer
+CUST0064,Aditya Joshi,aditya.joshi64@example.com,Bhubaneswar,Odisha,East,2025-01-15,Consumer
+CUST0065,Vikram Sharma,vikram.sharma65@example.com,Mumbai,Maharashtra,West,2025-04-11,Corporate
+CUST0066,Varun Verma,varun.verma66@example.com,Hyderabad,Telangana,South,2022-11-19,Consumer
+CUST0067,Varun Patel,varun.patel67@example.com,Nagpur,Maharashtra,West,2022-05-21,Small Business
+CUST0068,Arjun Desai,arjun.desai68@example.com,Delhi,Delhi,North,2024-04-06,Consumer
+CUST0069,Riya Kumar,riya.kumar69@example.com,Kochi,Kerala,South,2022-03-23,Small Business
+CUST0070,Arjun Reddy,arjun.reddy70@example.com,Kolkata,West Bengal,East,2025-04-10,Small Business
+CUST0071,Varun Mehta,varun.mehta71@example.com,Jaipur,Rajasthan,North,2023-02-23,Small Business
+CUST0072,Vikram Kumar,vikram.kumar72@example.com,Jaipur,Rajasthan,North,2024-03-21,Consumer
+CUST0073,Kavya Iyer,kavya.iyer73@example.com,Lucknow,Uttar Pradesh,North,2022-05-29,Consumer
+CUST0074,Aisha Joshi,aisha.joshi74@example.com,Kochi,Kerala,South,2022-07-24,Consumer
+CUST0075,Pooja Kumar,pooja.kumar75@example.com,Hyderabad,Telangana,South,2023-06-28,Consumer
+CUST0076,Karan Verma,karan.verma76@example.com,Pune,Maharashtra,West,2023-05-16,Corporate
+CUST0077,Kavya Nadar,,Chennai,Tamil Nadu,South,2025-01-17,Small Business
+CUST0078,Kavya Joshi,kavya.joshi78@example.com,Kolkata,West Bengal,East,2024-12-19,Consumer
+CUST0079,Pooja Singh,pooja.singh79@example.com,Kolkata,West Bengal,East,2022-08-01,Consumer
+CUST0080,Neha Patel,neha.patel80@example.com,Pune,Maharashtra,West,2025-02-07,Consumer
+CUST0081,Neha Singh,neha.singh81@example.com,Kochi,Kerala,South,2023-03-08,Small Business
+CUST0082,Vikram Kumar,vikram.kumar82@example.com,Kolkata,West Bengal,East,2023-06-25,Small Business
+CUST0083,Sanjay Singh,sanjay.singh83@example.com,Mumbai,Maharashtra,West,2022-07-09,Small Business
+CUST0084,Meera Rao,meera.rao84@example.com,Jaipur,Rajasthan,North,2022-04-01,Consumer
+CUST0085,Vikram Das,vikram.das85@example.com,Nagpur,Maharashtra,West,2023-06-21,Consumer
+CUST0086,Aisha Gupta,aisha.gupta86@example.com,Bhubaneswar,Odisha,East,2024-05-25,Small Business
+CUST0087,Aarav Patel,aarav.patel87@example.com,Pune,Maharashtra,West,2022-11-02,Small Business
+CUST0088,Aditya Rao,aditya.rao88@example.com,Lucknow,Uttar Pradesh,North,2025-04-07,Small Business
+CUST0089,Rohan Reddy,rohan.reddy89@example.com,Nagpur,Maharashtra,West,2022-03-27,Corporate
+CUST0090,Karan Verma,karan.verma90@example.com,Mumbai,Maharashtra,West,2024-01-03,Consumer
+CUST0091,Sneha Desai,sneha.desai91@example.com,Pune,Maharashtra,West,2023-12-26,Small Business
+CUST0092,Meera Joshi,meera.joshi92@example.com,Bhubaneswar,Odisha,East,2022-11-13,Consumer
+CUST0093,Priya Das,priya.das93@example.com,Nagpur,Maharashtra,West,2024-04-24,Consumer
+CUST0094,Priya Nair,priya.nair94@example.com,Lucknow,Uttar Pradesh,North,2024-04-23,Small Business
+CUST0095,Sneha Singh,sneha.singh95@example.com,Nagpur,Maharashtra,West,2022-08-10,Corporate
+CUST0096,Aditya Rao,aditya.rao96@example.com,Chennai,Tamil Nadu,South,2023-04-01,Consumer
+CUST0097,Aisha Mehta,aisha.mehta97@example.com,Jaipur,Rajasthan,North,2023-04-12,Consumer
+CUST0098,Aarav Desai,aarav.desai98@example.com,Delhi,Delhi,North,2024-03-27,Corporate
+CUST0099,Neha Rao,neha.rao99@example.com,Pune,Maharashtra,West,2023-07-26,Corporate
+CUST0100,Varun Reddy,varun.reddy100@example.com,Kolkata,West Bengal,East,2025-01-03,Corporate
+CUST0101,Aarav Patel,aarav.patel101@example.com,Jaipur,Rajasthan,North,2023-01-01,Small Business
+CUST0102,Neha Sharma,neha.sharma102@example.com,Pune,Maharashtra,West,2024-06-08,Corporate
+CUST0103,Vikram Reddy,vikram.reddy103@example.com,Kochi,Kerala,South,2024-11-13,Consumer
+CUST0104,Ishita Verma,ishita.verma104@example.com,Kochi,Kerala,South,2023-01-25,Corporate
+CUST0105,Aditya Nair,aditya.nair105@example.com,Bengaluru,Karnataka,South,2022-01-04,Small Business
+CUST0106,Pooja Desai,pooja.desai106@example.com,Bhubaneswar,Odisha,East,2023-02-08,Corporate
+CUST0107,Meera Patel,meera.patel107@example.com,Kolkata,West Bengal,East,2023-11-08,Small Business
+CUST0108,Vikram Desai,vikram.desai108@example.com,Pune,Maharashtra,West,2023-09-08,Small Business
+CUST0109,Kavya Desai,kavya.desai109@example.com,Bengaluru,Karnataka,South,2023-10-31,Corporate
+CUST0110,Kavya Gupta,kavya.gupta110@example.com,Nagpur,Maharashtra,West,2023-01-28,Corporate
+CUST0111,Ishita Desai,ishita.desai111@example.com,Bhubaneswar,Odisha,East,2022-12-23,Small Business
+CUST0112,Riya Singh,riya.singh112@example.com,Bengaluru,Karnataka,South,2025-01-27,Consumer
+CUST0113,Kavya Singh,kavya.singh113@example.com,Delhi,Delhi,North,2024-05-30,Small Business
+CUST0114,Nikhil Desai,nikhil.desai114@example.com,Lucknow,Uttar Pradesh,North,2024-08-10,Corporate
+CUST0115,Aisha Desai,aisha.desai115@example.com,Delhi,Delhi,North,2024-11-12,Corporate
+CUST0116,Priya Desai,priya.desai116@example.com,Pune,Maharashtra,West,2023-08-05,Small Business
+CUST0117,Nikhil Mehta,nikhil.mehta117@example.com,Pune,Maharashtra,West,2023-04-27,Small Business
+CUST0118,Kavya Kumar,kavya.kumar118@example.com,Delhi,Delhi,North,2022-10-29,Consumer
+CUST0119,Aditya Kumar,aditya.kumar119@example.com,Chennai,Tamil Nadu,South,2022-05-30,Corporate
+CUST0120,Meera Verma,meera.verma120@example.com,Kolkata,West Bengal,East,2025-03-24,Consumer
+CUST0121,Ishita Iyer,ishita.iyer121@example.com,Bengaluru,Karnataka,South,2023-05-15,Consumer
+CUST0122,Aarav Verma,aarav.verma122@example.com,Pune,Maharashtra,West,2024-05-20,Consumer
+CUST0123,Priya Das,priya.das123@example.com,Bhubaneswar,Odisha,East,2024-11-26,Corporate
+CUST0124,Aditya Gupta,aditya.gupta124@example.com,Delhi,Delhi,North,2022-09-06,Corporate
+CUST0125,Rohan Das,rohan.das125@example.com,Chennai,Tamil Nadu,South,2024-12-23,Small Business
+CUST0126,Nikhil Mehta,nikhil.mehta126@example.com,Chennai,Tamil Nadu,South,2024-10-30,Corporate
+CUST0127,Pooja Iyer,pooja.iyer127@example.com,Nagpur,Maharashtra,West,2024-08-30,Corporate
+CUST0128,Neha Das,neha.das128@example.com,Delhi,Delhi,North,2023-07-22,Small Business
+CUST0129,Sanjay Desai,sanjay.desai129@example.com,Delhi,Delhi,North,2023-07-17,Corporate
+CUST0130,Arjun Nair,arjun.nair130@example.com,Jaipur,Rajasthan,North,2023-04-26,Corporate
+CUST0131,Vikram Mehta,vikram.mehta131@example.com,Hyderabad,Telangana,South,2022-06-15,Consumer
+CUST0132,Rohan Kumar,rohan.kumar132@example.com,Bengaluru,Karnataka,South,2022-11-09,Small Business
+CUST0133,Ananya Patel,ananya.patel133@example.com,Bengaluru,Karnataka,South,2024-04-14,Corporate
+CUST0134,Pooja Iyer,pooja.iyer134@example.com,Bengaluru,Karnataka,South,2022-05-08,Consumer
+CUST0135,Meera Reddy,meera.reddy135@example.com,Kochi,Kerala,South,2022-02-10,Small Business
+CUST0136,Ishita Iyer,ishita.iyer136@example.com,Mumbai,Maharashtra,West,2023-12-22,Corporate
+CUST0137,Ishita Rao,,Bengaluru,Karnataka,South,2025-01-07,Small Business
+CUST0138,Pooja Das,pooja.das138@example.com,Kochi,Kerala,South,2023-03-28,Corporate
+CUST0139,Sneha Singh,sneha.singh139@example.com,Bengaluru,Karnataka,South,2024-09-21,Consumer
+CUST0140,Ishita Mehta,ishita.mehta140@example.com,Kolkata,West Bengal,East,2024-04-08,Small Business
+CUST0141,Priya Rao,priya.rao141@example.com,Chennai,Tamil Nadu,South,2022-09-19,Small Business
+CUST0142,Pooja Sharma,pooja.sharma142@example.com,Bengaluru,Karnataka,South,2025-03-01,Small Business
+CUST0143,Aarav Patel,aarav.patel143@example.com,Kolkata,West Bengal,East,2024-05-27,Consumer
+CUST0144,Aisha Nadar,aisha.nadar144@example.com,Mumbai,Maharashtra,West,2023-06-17,Corporate
+CUST0145,Vikram Kumar,vikram.kumar145@example.com,Chennai,Tamil Nadu,South,2023-11-01,Corporate
+CUST0146,Ishita Singh,ishita.singh146@example.com,Bengaluru,Karnataka,South,2023-06-01,Consumer
+CUST0147,Sanjay Sharma,sanjay.sharma147@example.com,Bhubaneswar,Odisha,East,2025-01-09,Consumer
+CUST0148,Karan Kumar,karan.kumar148@example.com,Kolkata,West Bengal,East,2022-05-21,Small Business
+CUST0149,Aditya Das,aditya.das149@example.com,Mumbai,Maharashtra,West,2023-05-22,Consumer
+CUST0150,Aarav Joshi,aarav.joshi150@example.com,Nagpur,Maharashtra,West,2023-05-04,Consumer
+CUST0151,Sanjay Desai,sanjay.desai151@example.com,Pune,Maharashtra,West,2025-03-01,Consumer
+CUST0152,Aisha Nair,aisha.nair152@example.com,Jaipur,Rajasthan,North,2024-01-26,Consumer
+CUST0153,Nikhil Joshi,nikhil.joshi153@example.com,Bhubaneswar,Odisha,East,2022-08-23,Consumer
+CUST0154,Kavya Patel,kavya.patel154@example.com,Kochi,Kerala,South,2022-02-22,Corporate
+CUST0155,Riya Desai,riya.desai155@example.com,Bengaluru,Karnataka,South,2024-03-23,Small Business
+CUST0156,Ananya Patel,ananya.patel156@example.com,Kochi,Kerala,South,2023-05-13,Consumer
+CUST0157,Kavya Rao,kavya.rao157@example.com,Kolkata,West Bengal,East,2022-09-05,Small Business
+CUST0158,Aditya Mehta,aditya.mehta158@example.com,Hyderabad,Telangana,South,2024-05-27,Small Business
+CUST0159,Karan Patel,karan.patel159@example.com,Hyderabad,Telangana,South,2023-11-30,Consumer
+CUST0160,Meera Rao,meera.rao160@example.com,Chennai,Tamil Nadu,South,2022-08-05,Corporate
+CUST0161,Karan Desai,karan.desai161@example.com,Chennai,Tamil Nadu,South,2022-11-10,Corporate
+CUST0162,Priya Nair,priya.nair162@example.com,Hyderabad,Telangana,South,2023-07-08,Small Business
+CUST0163,Pooja Das,pooja.das163@example.com,Chennai,Tamil Nadu,South,2024-08-10,Corporate
+CUST0164,Riya Singh,riya.singh164@example.com,Lucknow,Uttar Pradesh,North,2023-05-18,Consumer
+CUST0165,Neha Verma,neha.verma165@example.com,Chennai,Tamil Nadu,South,2023-05-15,Corporate
+CUST0166,Riya Joshi,riya.joshi166@example.com,Kolkata,West Bengal,East,2024-02-16,Corporate
+CUST0167,Aarav Iyer,aarav.iyer167@example.com,Lucknow,Uttar Pradesh,North,2023-01-08,Corporate
+CUST0168,Ananya Mehta,ananya.mehta168@example.com,Jaipur,Rajasthan,North,2023-11-29,Corporate
+CUST0169,Nikhil Nair,nikhil.nair169@example.com,Jaipur,Rajasthan,North,2025-02-12,Consumer
+CUST0170,Varun Kumar,varun.kumar170@example.com,Pune,Maharashtra,West,2023-05-10,Small Business
+CUST0171,Meera Iyer,meera.iyer171@example.com,Hyderabad,Telangana,South,2023-05-08,Small Business
+CUST0172,Sanjay Desai,sanjay.desai172@example.com,Bhubaneswar,Odisha,East,2024-10-02,Corporate
+CUST0173,Aarav Patel,aarav.patel173@example.com,Jaipur,Rajasthan,North,2023-03-30,Corporate
+CUST0174,Sneha Singh,sneha.singh174@example.com,Kolkata,West Bengal,East,2025-04-06,Corporate
+CUST0175,Sanjay Gupta,sanjay.gupta175@example.com,Hyderabad,Telangana,South,2023-12-06,Corporate
+CUST0176,Pooja Mehta,pooja.mehta176@example.com,Lucknow,Uttar Pradesh,North,2024-07-18,Corporate
+CUST0177,Kavya Singh,kavya.singh177@example.com,Delhi,Delhi,North,2022-09-05,Small Business
+CUST0178,Ananya Mehta,ananya.mehta178@example.com,Pune,Maharashtra,West,2025-01-02,Small Business
+CUST0179,Priya Kumar,priya.kumar179@example.com,Delhi,Delhi,North,2024-09-18,Corporate
+CUST0180,Riya Das,riya.das180@example.com,Hyderabad,Telangana,South,2023-08-03,Consumer
+CUST0181,Ananya Singh,ananya.singh181@example.com,Delhi,Delhi,North,2024-01-10,Consumer
+CUST0182,Kavya Sharma,kavya.sharma182@example.com,Bhubaneswar,Odisha,East,2024-12-29,Consumer
+CUST0183,Neha Sharma,neha.sharma183@example.com,Mumbai,Maharashtra,West,2025-02-07,Corporate
+CUST0184,Rohan Desai,rohan.desai184@example.com,Chennai,Tamil Nadu,South,2022-07-30,Consumer
+CUST0185,Riya Singh,riya.singh185@example.com,Chennai,Tamil Nadu,South,2024-09-07,Corporate
+CUST0186,Vikram Nadar,vikram.nadar186@example.com,Mumbai,Maharashtra,West,2023-06-02,Corporate
+CUST0187,Rahul Rao,rahul.rao187@example.com,Pune,Maharashtra,West,2024-03-31,Corporate
+CUST0188,Arjun Joshi,arjun.joshi188@example.com,Kolkata,West Bengal,East,2022-04-20,Consumer
+CUST0189,Rohan Das,rohan.das189@example.com,Kochi,Kerala,South,2023-09-15,Consumer
+CUST0190,Sneha Patel,sneha.patel190@example.com,Hyderabad,Telangana,South,2024-05-02,Small Business
+CUST0191,Nikhil Das,nikhil.das191@example.com,Kochi,Kerala,South,2023-04-08,Small Business
+CUST0192,Ishita Iyer,ishita.iyer192@example.com,Chennai,Tamil Nadu,South,2023-09-01,Small Business
+CUST0193,Meera Singh,meera.singh193@example.com,Kochi,Kerala,South,2022-05-04,Small Business
+CUST0194,Rahul Das,rahul.das194@example.com,Delhi,Delhi,North,2023-03-09,Corporate
+CUST0195,Arjun Nadar,arjun.nadar195@example.com,Delhi,Delhi,North,2022-12-22,Small Business
+CUST0196,Arjun Nadar,arjun.nadar196@example.com,Mumbai,Maharashtra,West,2024-04-16,Corporate
+CUST0197,Nikhil Iyer,nikhil.iyer197@example.com,Jaipur,Rajasthan,North,2022-03-08,Consumer
+CUST0198,Kavya Nair,kavya.nair198@example.com,Jaipur,Rajasthan,North,2024-07-18,Consumer
+CUST0199,Sneha Verma,sneha.verma199@example.com,Jaipur,Rajasthan,North,2023-02-10,Corporate
+CUST0200,Rahul Gupta,rahul.gupta200@example.com,Delhi,Delhi,North,2022-11-02,Corporate
+CUST0201,Rohan Patel,rohan.patel201@example.com,Mumbai,Maharashtra,West,2022-12-06,Corporate
+CUST0202,Nikhil Nair,nikhil.nair202@example.com,Kochi,Kerala,South,2023-08-15,Corporate
+CUST0203,Rahul Iyer,rahul.iyer203@example.com,Bhubaneswar,Odisha,East,2023-09-15,Small Business
+CUST0204,Ishita Singh,ishita.singh204@example.com,Hyderabad,Telangana,South,2025-01-10,Corporate
+CUST0205,Aisha Patel,aisha.patel205@example.com,Kochi,Kerala,South,2022-03-23,Corporate
+CUST0206,Vikram Joshi,vikram.joshi206@example.com,Jaipur,Rajasthan,North,2022-02-22,Consumer
+CUST0207,Sneha Desai,sneha.desai207@example.com,Kochi,Kerala,South,2022-02-12,Small Business
+CUST0208,Neha Joshi,neha.joshi208@example.com,Mumbai,Maharashtra,West,2022-12-25,Corporate
+CUST0209,Varun Desai,varun.desai209@example.com,Chennai,Tamil Nadu,South,2023-07-24,Consumer
+CUST0210,Riya Reddy,riya.reddy210@example.com,Kolkata,West Bengal,East,2024-10-04,Consumer
+CUST0211,Sanjay Mehta,sanjay.mehta211@example.com,Bengaluru,Karnataka,South,2023-11-14,Corporate
+CUST0212,Rahul Rao,rahul.rao212@example.com,Nagpur,Maharashtra,West,2023-11-07,Corporate
+CUST0213,Sanjay Singh,sanjay.singh213@example.com,Kolkata,West Bengal,East,2024-03-31,Small Business
+CUST0214,Aditya Iyer,aditya.iyer214@example.com,Pune,Maharashtra,West,2023-10-07,Corporate
+CUST0215,Vikram Patel,vikram.patel215@example.com,Bengaluru,Karnataka,South,2024-11-19,Consumer
+CUST0216,Pooja Iyer,pooja.iyer216@example.com,Bengaluru,Karnataka,South,2022-04-22,Consumer
+CUST0217,Varun Mehta,varun.mehta217@example.com,Kochi,Kerala,South,2024-10-17,Small Business
+CUST0218,Aisha Das,aisha.das218@example.com,Mumbai,Maharashtra,West,2023-02-21,Corporate
+CUST0219,Pooja Nadar,pooja.nadar219@example.com,Jaipur,Rajasthan,North,2024-06-16,Small Business
+CUST0220,Sanjay Patel,sanjay.patel220@example.com,Mumbai,Maharashtra,West,2023-05-06,Small Business
+CUST0221,Priya Singh,priya.singh221@example.com,Hyderabad,Telangana,South,2022-01-29,Small Business
+CUST0222,Meera Patel,meera.patel222@example.com,Delhi,Delhi,North,2022-08-21,Corporate
+CUST0223,Rahul Desai,rahul.desai223@example.com,Nagpur,Maharashtra,West,2024-10-17,Small Business
+CUST0224,Kavya Gupta,kavya.gupta224@example.com,Bhubaneswar,Odisha,East,2023-07-14,Corporate
+CUST0225,Sanjay Iyer,sanjay.iyer225@example.com,Delhi,Delhi,North,2024-07-24,Small Business
+CUST0226,Rohan Reddy,rohan.reddy226@example.com,Delhi,Delhi,North,2024-11-06,Small Business
+CUST0227,Rohan Rao,rohan.rao227@example.com,Pune,Maharashtra,West,2023-07-20,Corporate
+CUST0228,Vikram Verma,vikram.verma228@example.com,Hyderabad,Telangana,South,2023-07-02,Consumer
+CUST0229,Kavya Nair,kavya.nair229@example.com,Jaipur,Rajasthan,North,2025-04-02,Small Business
+CUST0230,Sanjay Rao,sanjay.rao230@example.com,Nagpur,Maharashtra,West,2024-07-03,Small Business
+CUST0231,Sanjay Mehta,sanjay.mehta231@example.com,Lucknow,Uttar Pradesh,North,2025-02-04,Small Business
+CUST0232,Ishita Iyer,ishita.iyer232@example.com,Lucknow,Uttar Pradesh,North,2023-01-22,Small Business
+CUST0233,Sneha Joshi,sneha.joshi233@example.com,Bengaluru,Karnataka,South,2023-04-24,Corporate
+CUST0234,Aditya Mehta,aditya.mehta234@example.com,Bhubaneswar,Odisha,East,2024-08-26,Small Business
+CUST0235,Ishita Reddy,ishita.reddy235@example.com,Kolkata,West Bengal,East,2022-11-08,Corporate
+CUST0236,Aditya Nadar,aditya.nadar236@example.com,Hyderabad,Telangana,South,2023-11-11,Consumer
+CUST0237,Aisha Patel,aisha.patel237@example.com,Hyderabad,Telangana,South,2024-07-24,Consumer
+CUST0238,Rohan Reddy,rohan.reddy238@example.com,Kolkata,West Bengal,East,2022-11-13,Consumer
+CUST0239,Sanjay Das,sanjay.das239@example.com,Jaipur,Rajasthan,North,2023-11-25,Small Business
+CUST0240,Ishita Desai,ishita.desai240@example.com,Pune,Maharashtra,West,2023-11-04,Small Business
+CUST0241,Pooja Reddy,pooja.reddy241@example.com,Lucknow,Uttar Pradesh,North,2024-09-26,Small Business
+CUST0242,Aditya Joshi,aditya.joshi242@example.com,Pune,Maharashtra,West,2023-04-26,Small Business
+CUST0243,Kavya Kumar,kavya.kumar243@example.com,Bhubaneswar,Odisha,East,2022-07-05,Corporate
+CUST0244,Rahul Das,rahul.das244@example.com,Kolkata,West Bengal,East,2022-07-25,Corporate
+CUST0245,Priya Nair,priya.nair245@example.com,Jaipur,Rajasthan,North,2022-03-01,Consumer
+CUST0246,Vikram Das,vikram.das246@example.com,Mumbai,Maharashtra,West,2023-08-24,Corporate
+CUST0247,Karan Reddy,karan.reddy247@example.com,Nagpur,Maharashtra,West,2023-05-16,Small Business
+CUST0248,Meera Joshi,meera.joshi248@example.com,Kolkata,West Bengal,East,2023-01-04,Consumer
+CUST0249,Priya Patel,priya.patel249@example.com,Kochi,Kerala,South,2024-02-23,Small Business
+CUST0250,Sneha Iyer,sneha.iyer250@example.com,Kochi,Kerala,South,2022-10-21,Consumer
+CUST0251,Aisha Desai,aisha.desai251@example.com,Jaipur,Rajasthan,North,2024-07-30,Corporate
+CUST0252,Aarav Verma,aarav.verma252@example.com,Chennai,Tamil Nadu,South,2023-08-13,Small Business
+CUST0253,Pooja Nadar,pooja.nadar253@example.com,Pune,Maharashtra,West,2024-06-23,Corporate
+CUST0254,Riya Singh,riya.singh254@example.com,Kolkata,West Bengal,East,2024-05-18,Small Business
+CUST0255,Neha Iyer,neha.iyer255@example.com,Jaipur,Rajasthan,North,2023-02-12,Corporate
+CUST0256,Sanjay Patel,sanjay.patel256@example.com,Delhi,Delhi,North,2024-02-21,Small Business
+CUST0257,Karan Joshi,karan.joshi257@example.com,Jaipur,Rajasthan,North,2023-08-28,Consumer
+CUST0258,Ishita Singh,ishita.singh258@example.com,Mumbai,Maharashtra,West,2025-03-05,Small Business
+CUST0259,Aditya Verma,aditya.verma259@example.com,Kochi,Kerala,South,2024-10-14,Corporate
+CUST0260,Sneha Joshi,sneha.joshi260@example.com,Lucknow,Uttar Pradesh,North,2023-03-25,Small Business
+CUST0261,Ananya Joshi,ananya.joshi261@example.com,Jaipur,Rajasthan,North,2022-10-08,Small Business
+CUST0262,Rahul Verma,rahul.verma262@example.com,Kolkata,West Bengal,East,2022-03-22,Corporate
+CUST0263,Aisha Sharma,aisha.sharma263@example.com,Kochi,Kerala,South,2024-01-18,Small Business
+CUST0264,Rohan Patel,rohan.patel264@example.com,Jaipur,Rajasthan,North,2023-11-01,Small Business
+CUST0265,Meera Nadar,meera.nadar265@example.com,Delhi,Delhi,North,2022-09-28,Small Business
+CUST0266,Karan Gupta,karan.gupta266@example.com,Hyderabad,Telangana,South,2023-07-13,Consumer
+CUST0267,Neha Verma,neha.verma267@example.com,Chennai,Tamil Nadu,South,2023-08-28,Small Business
+CUST0268,Vikram Das,vikram.das268@example.com,Pune,Maharashtra,West,2024-08-17,Consumer
+CUST0269,Rohan Das,rohan.das269@example.com,Delhi,Delhi,North,2024-03-24,Small Business
+CUST0270,Karan Patel,karan.patel270@example.com,Bengaluru,Karnataka,South,2022-01-29,Corporate
+CUST0271,Pooja Patel,pooja.patel271@example.com,Chennai,Tamil Nadu,South,2024-01-25,Small Business
+CUST0272,Neha Joshi,neha.joshi272@example.com,Bengaluru,Karnataka,South,2024-01-31,Consumer
+CUST0273,Sneha Iyer,sneha.iyer273@example.com,Mumbai,Maharashtra,West,2025-02-23,Corporate
+CUST0274,Nikhil Kumar,nikhil.kumar274@example.com,Kolkata,West Bengal,East,2022-05-10,Small Business
+CUST0275,Aisha Verma,aisha.verma275@example.com,Bhubaneswar,Odisha,East,2023-09-11,Small Business
+CUST0276,Meera Patel,meera.patel276@example.com,Nagpur,Maharashtra,West,2022-04-03,Consumer
+CUST0277,Kavya Iyer,kavya.iyer277@example.com,Pune,Maharashtra,West,2022-07-19,Consumer
+CUST0278,Pooja Nadar,pooja.nadar278@example.com,Bengaluru,Karnataka,South,2024-07-18,Corporate
+CUST0279,Pooja Reddy,pooja.reddy279@example.com,Kochi,Kerala,South,2022-11-13,Corporate
+CUST0280,Rahul Rao,rahul.rao280@example.com,Chennai,Tamil Nadu,South,2024-04-15,Corporate
+CUST0281,Aditya Nair,,Lucknow,Uttar Pradesh,North,2023-03-21,Corporate
+CUST0282,Aisha Kumar,aisha.kumar282@example.com,Lucknow,Uttar Pradesh,North,2022-07-23,Small Business
+CUST0283,Karan Gupta,karan.gupta283@example.com,Kolkata,West Bengal,East,2024-01-05,Consumer
+CUST0284,Ishita Singh,ishita.singh284@example.com,Delhi,Delhi,North,2022-09-08,Corporate
+CUST0285,Arjun Desai,arjun.desai285@example.com,Delhi,Delhi,North,2022-02-13,Consumer
+CUST0286,Vikram Kumar,vikram.kumar286@example.com,Nagpur,Maharashtra,West,2025-03-02,Consumer
+CUST0287,Arjun Rao,arjun.rao287@example.com,Hyderabad,Telangana,South,2023-03-01,Small Business
+CUST0288,Ananya Rao,ananya.rao288@example.com,Delhi,Delhi,North,2023-11-04,Consumer
+CUST0289,Nikhil Sharma,nikhil.sharma289@example.com,Jaipur,Rajasthan,North,2022-10-24,Consumer
+CUST0290,Pooja Singh,pooja.singh290@example.com,Nagpur,Maharashtra,West,2022-08-14,Small Business
+CUST0291,Aarav Nadar,aarav.nadar291@example.com,Mumbai,Maharashtra,West,2024-01-04,Consumer
+CUST0292,Riya Mehta,riya.mehta292@example.com,Mumbai,Maharashtra,West,2022-12-23,Corporate
+CUST0293,Aditya Nadar,aditya.nadar293@example.com,Bhubaneswar,Odisha,East,2024-05-12,Small Business
+CUST0294,Rahul Nair,rahul.nair294@example.com,Pune,Maharashtra,West,2024-09-02,Corporate
+CUST0295,Karan Gupta,karan.gupta295@example.com,Kochi,Kerala,South,2022-08-12,Corporate
+CUST0296,Varun Kumar,varun.kumar296@example.com,Kochi,Kerala,South,2022-03-30,Small Business
+CUST0297,Varun Singh,varun.singh297@example.com,Chennai,Tamil Nadu,South,2022-03-05,Consumer
+CUST0298,Sanjay Rao,sanjay.rao298@example.com,Bengaluru,Karnataka,South,2024-05-23,Small Business
+CUST0299,Rahul Iyer,rahul.iyer299@example.com,Bhubaneswar,Odisha,East,2024-06-27,Consumer
+CUST0300,Arjun Mehta,arjun.mehta300@example.com,Kochi,Kerala,South,2022-10-31,Consumer
+CUST0301,Rohan Singh,rohan.singh301@example.com,Kochi,Kerala,South,2025-04-13,Small Business
+CUST0302,Vikram Reddy,vikram.reddy302@example.com,Kochi,Kerala,South,2024-12-22,Corporate
+CUST0303,Aisha Gupta,aisha.gupta303@example.com,Kochi,Kerala,South,2024-05-31,Consumer
+CUST0304,Rahul Rao,rahul.rao304@example.com,Kolkata,West Bengal,East,2025-02-03,Small Business
+CUST0305,Ananya Reddy,ananya.reddy305@example.com,Chennai,Tamil Nadu,South,2023-04-13,Corporate
+CUST0306,Vikram Rao,vikram.rao306@example.com,Chennai,Tamil Nadu,South,2024-03-27,Corporate
+CUST0307,Rahul Mehta,rahul.mehta307@example.com,Bengaluru,Karnataka,South,2023-10-03,Small Business
+CUST0308,Neha Mehta,neha.mehta308@example.com,Nagpur,Maharashtra,West,2024-08-29,Consumer
+CUST0309,Arjun Rao,arjun.rao309@example.com,Pune,Maharashtra,West,2022-07-10,Corporate
+CUST0310,Rahul Nair,rahul.nair310@example.com,Bhubaneswar,Odisha,East,2024-02-03,Consumer
+CUST0311,Pooja Sharma,pooja.sharma311@example.com,Kochi,Kerala,South,2025-02-24,Small Business
+CUST0312,Vikram Desai,vikram.desai312@example.com,Pune,Maharashtra,West,2024-04-21,Corporate
+CUST0313,Meera Rao,meera.rao313@example.com,Bhubaneswar,Odisha,East,2022-04-16,Corporate
+CUST0314,Nikhil Singh,nikhil.singh314@example.com,Lucknow,Uttar Pradesh,North,2022-08-01,Small Business
+CUST0315,Varun Kumar,varun.kumar315@example.com,Nagpur,Maharashtra,West,2024-09-14,Consumer
+CUST0316,Rahul Mehta,rahul.mehta316@example.com,Hyderabad,Telangana,South,2024-01-23,Consumer
+CUST0317,Neha Joshi,neha.joshi317@example.com,Delhi,Delhi,North,2024-05-28,Small Business
+CUST0318,Nikhil Joshi,nikhil.joshi318@example.com,Kolkata,West Bengal,East,2025-02-14,Consumer
+CUST0319,Nikhil Verma,nikhil.verma319@example.com,Kolkata,West Bengal,East,2023-07-02,Consumer
+CUST0320,Priya Singh,,Bhubaneswar,Odisha,East,2023-09-25,Corporate
+CUST0321,Karan Sharma,karan.sharma321@example.com,Nagpur,Maharashtra,West,2022-10-21,Small Business
+CUST0322,Ishita Patel,ishita.patel322@example.com,Nagpur,Maharashtra,West,2022-03-04,Consumer
+CUST0323,Varun Kumar,varun.kumar323@example.com,Bengaluru,Karnataka,South,2024-05-09,Corporate
+CUST0324,Vikram Nadar,vikram.nadar324@example.com,Lucknow,Uttar Pradesh,North,2023-10-01,Small Business
+CUST0325,Vikram Das,vikram.das325@example.com,Kochi,Kerala,South,2022-06-23,Consumer
+CUST0326,Rohan Nadar,rohan.nadar326@example.com,Kochi,Kerala,South,2022-04-12,Small Business
+CUST0327,Arjun Singh,arjun.singh327@example.com,Chennai,Tamil Nadu,South,2024-05-18,Corporate
+CUST0328,Nikhil Iyer,nikhil.iyer328@example.com,Bengaluru,Karnataka,South,2023-07-14,Consumer
+CUST0329,Varun Patel,varun.patel329@example.com,Lucknow,Uttar Pradesh,North,2024-05-30,Consumer
+CUST0330,Kavya Desai,kavya.desai330@example.com,Kolkata,West Bengal,East,2024-09-23,Small Business
+CUST0331,Kavya Sharma,kavya.sharma331@example.com,Delhi,Delhi,North,2024-03-20,Small Business
+CUST0332,Aditya Sharma,aditya.sharma332@example.com,Delhi,Delhi,North,2023-09-10,Consumer
+CUST0333,Rohan Das,rohan.das333@example.com,Jaipur,Rajasthan,North,2023-08-16,Corporate
+CUST0334,Rahul Sharma,rahul.sharma334@example.com,Chennai,Tamil Nadu,South,2024-05-31,Consumer
+CUST0335,Rohan Reddy,rohan.reddy335@example.com,Hyderabad,Telangana,South,2023-04-17,Small Business
+CUST0336,Pooja Rao,pooja.rao336@example.com,Kolkata,West Bengal,East,2023-12-27,Consumer
+CUST0337,Ishita Rao,ishita.rao337@example.com,Bhubaneswar,Odisha,East,2022-03-28,Corporate
+CUST0338,Aarav Iyer,aarav.iyer338@example.com,Pune,Maharashtra,West,2023-10-04,Small Business
+CUST0339,Meera Joshi,meera.joshi339@example.com,Bengaluru,Karnataka,South,2024-05-05,Corporate
+CUST0340,Rahul Reddy,rahul.reddy340@example.com,Mumbai,Maharashtra,West,2023-10-28,Consumer
+CUST0341,Nikhil Iyer,nikhil.iyer341@example.com,Bhubaneswar,Odisha,East,2024-01-12,Consumer
+CUST0342,Meera Rao,meera.rao342@example.com,Pune,Maharashtra,West,2023-05-14,Corporate
+CUST0343,Riya Reddy,riya.reddy343@example.com,Hyderabad,Telangana,South,2022-06-11,Corporate
+CUST0344,Kavya Nair,kavya.nair344@example.com,Lucknow,Uttar Pradesh,North,2023-03-30,Corporate
+CUST0345,Priya Patel,priya.patel345@example.com,Hyderabad,Telangana,South,2022-08-22,Small Business
+CUST0346,Varun Kumar,varun.kumar346@example.com,Lucknow,Uttar Pradesh,North,2023-12-21,Small Business
+CUST0347,Rohan Kumar,rohan.kumar347@example.com,Pune,Maharashtra,West,2022-10-27,Corporate
+CUST0348,Ananya Nadar,ananya.nadar348@example.com,Kochi,Kerala,South,2022-11-10,Small Business
+CUST0349,Arjun Nadar,arjun.nadar349@example.com,Kolkata,West Bengal,East,2024-10-08,Corporate
+CUST0350,Riya Das,riya.das350@example.com,Kochi,Kerala,South,2024-07-08,Small Business
+CUST0351,Riya Desai,riya.desai351@example.com,Kolkata,West Bengal,East,2023-10-24,Small Business
+CUST0352,Vikram Nadar,vikram.nadar352@example.com,Chennai,Tamil Nadu,South,2022-05-20,Corporate
+CUST0353,Aisha Desai,aisha.desai353@example.com,Jaipur,Rajasthan,North,2023-07-17,Small Business
+CUST0354,Aditya Mehta,aditya.mehta354@example.com,Hyderabad,Telangana,South,2022-06-01,Corporate
+CUST0355,Aisha Iyer,aisha.iyer355@example.com,Mumbai,Maharashtra,West,2022-04-27,Corporate
+CUST0356,Kavya Patel,kavya.patel356@example.com,Kolkata,West Bengal,East,2022-07-04,Small Business
+CUST0357,Nikhil Gupta,nikhil.gupta357@example.com,Bengaluru,Karnataka,South,2024-08-05,Small Business
+CUST0358,Pooja Das,pooja.das358@example.com,Bhubaneswar,Odisha,East,2022-03-26,Corporate
+CUST0359,Riya Desai,riya.desai359@example.com,Delhi,Delhi,North,2023-10-21,Small Business
+CUST0360,Sanjay Gupta,sanjay.gupta360@example.com,Nagpur,Maharashtra,West,2022-05-07,Corporate
+CUST0361,Rahul Das,rahul.das361@example.com,Lucknow,Uttar Pradesh,North,2022-06-22,Small Business
+CUST0362,Priya Sharma,priya.sharma362@example.com,Delhi,Delhi,North,2024-06-15,Corporate
+CUST0363,Varun Gupta,varun.gupta363@example.com,Kochi,Kerala,South,2022-11-22,Corporate
+CUST0364,Karan Verma,karan.verma364@example.com,Jaipur,Rajasthan,North,2024-03-04,Corporate
+CUST0365,Vikram Desai,vikram.desai365@example.com,Kochi,Kerala,South,2022-04-18,Small Business
+CUST0366,Vikram Patel,vikram.patel366@example.com,Lucknow,Uttar Pradesh,North,2022-07-13,Small Business
+CUST0367,Ishita Singh,ishita.singh367@example.com,Jaipur,Rajasthan,North,2022-11-04,Corporate
+CUST0368,Arjun Joshi,arjun.joshi368@example.com,Kolkata,West Bengal,East,2022-10-17,Corporate
+CUST0369,Kavya Desai,kavya.desai369@example.com,Bhubaneswar,Odisha,East,2024-03-13,Consumer
+CUST0370,Nikhil Nair,nikhil.nair370@example.com,Pune,Maharashtra,West,2023-09-27,Small Business
+CUST0371,Ishita Desai,ishita.desai371@example.com,Lucknow,Uttar Pradesh,North,2022-09-19,Small Business
+CUST0372,Varun Patel,varun.patel372@example.com,Kolkata,West Bengal,East,2024-05-17,Small Business
+CUST0373,Karan Sharma,karan.sharma373@example.com,Lucknow,Uttar Pradesh,North,2023-09-25,Consumer
+CUST0374,Ananya Mehta,ananya.mehta374@example.com,Chennai,Tamil Nadu,South,2023-01-29,Consumer
+CUST0375,Rohan Nadar,rohan.nadar375@example.com,Pune,Maharashtra,West,2023-08-29,Consumer
+CUST0376,Varun Das,varun.das376@example.com,Hyderabad,Telangana,South,2024-12-14,Consumer
+CUST0377,Vikram Verma,vikram.verma377@example.com,Kochi,Kerala,South,2022-09-26,Small Business
+CUST0378,Ishita Nadar,ishita.nadar378@example.com,Nagpur,Maharashtra,West,2023-01-06,Small Business
+CUST0379,Nikhil Das,nikhil.das379@example.com,Nagpur,Maharashtra,West,2024-06-15,Consumer
+CUST0380,Meera Mehta,meera.mehta380@example.com,Kolkata,West Bengal,East,2023-05-02,Corporate
+CUST0381,Nikhil Singh,nikhil.singh381@example.com,Bhubaneswar,Odisha,East,2024-07-08,Consumer
+CUST0382,Pooja Kumar,pooja.kumar382@example.com,Jaipur,Rajasthan,North,2024-08-18,Consumer
+CUST0383,Karan Desai,karan.desai383@example.com,Kochi,Kerala,South,2024-06-21,Corporate
+CUST0384,Kavya Das,kavya.das384@example.com,Bengaluru,Karnataka,South,2024-10-26,Small Business
+CUST0385,Meera Nadar,meera.nadar385@example.com,Delhi,Delhi,North,2022-10-11,Corporate
+CUST0386,Aditya Desai,aditya.desai386@example.com,Chennai,Tamil Nadu,South,2024-01-31,Small Business
+CUST0387,Rahul Nair,rahul.nair387@example.com,Hyderabad,Telangana,South,2022-09-13,Corporate
+CUST0388,Arjun Das,arjun.das388@example.com,Nagpur,Maharashtra,West,2023-07-13,Corporate
+CUST0389,Varun Nadar,varun.nadar389@example.com,Bengaluru,Karnataka,South,2022-07-07,Consumer
+CUST0390,Aisha Verma,aisha.verma390@example.com,Lucknow,Uttar Pradesh,North,2022-02-24,Corporate
+CUST0391,Aditya Reddy,aditya.reddy391@example.com,Hyderabad,Telangana,South,2024-02-05,Consumer
+CUST0392,Ishita Patel,ishita.patel392@example.com,Lucknow,Uttar Pradesh,North,2023-04-05,Consumer
+CUST0393,Vikram Verma,vikram.verma393@example.com,Pune,Maharashtra,West,2023-11-18,Consumer
+CUST0394,Rohan Sharma,rohan.sharma394@example.com,Jaipur,Rajasthan,North,2024-08-25,Small Business
+CUST0395,Rohan Das,rohan.das395@example.com,Bhubaneswar,Odisha,East,2024-08-18,Corporate
+CUST0396,Nikhil Sharma,nikhil.sharma396@example.com,Pune,Maharashtra,West,2022-02-08,Corporate
+CUST0397,Ananya Rao,ananya.rao397@example.com,Nagpur,Maharashtra,West,2025-01-28,Small Business
+CUST0398,Nikhil Gupta,nikhil.gupta398@example.com,Bengaluru,Karnataka,South,2022-08-16,Corporate
+CUST0399,Sneha Singh,sneha.singh399@example.com,Pune,Maharashtra,West,2022-04-08,Consumer
+CUST0400,Meera Desai,meera.desai400@example.com,Kochi,Kerala,South,2024-07-25,Consumer
+CUST0401,Rahul Rao,rahul.rao401@example.com,Chennai,Tamil Nadu,South,2025-01-02,Consumer
+CUST0402,Varun Joshi,varun.joshi402@example.com,Delhi,Delhi,North,2022-10-22,Corporate
+CUST0403,Meera Sharma,meera.sharma403@example.com,Kochi,Kerala,South,2023-12-24,Consumer
+CUST0404,Riya Reddy,riya.reddy404@example.com,Nagpur,Maharashtra,West,2022-06-25,Small Business
+CUST0405,Karan Patel,karan.patel405@example.com,Hyderabad,Telangana,South,2025-01-19,Small Business
+CUST0406,Varun Gupta,varun.gupta406@example.com,Mumbai,Maharashtra,West,2024-03-10,Corporate
+CUST0407,Aditya Desai,aditya.desai407@example.com,Bengaluru,Karnataka,South,2024-02-04,Corporate
+CUST0408,Aarav Mehta,aarav.mehta408@example.com,Pune,Maharashtra,West,2023-12-08,Consumer
+CUST0409,Rahul Das,rahul.das409@example.com,Kochi,Kerala,South,2023-11-12,Consumer
+CUST0410,Aditya Mehta,aditya.mehta410@example.com,Hyderabad,Telangana,South,2023-11-25,Small Business
+CUST0411,Priya Rao,priya.rao411@example.com,Kolkata,West Bengal,East,2024-08-09,Small Business
+CUST0412,Sanjay Desai,,Nagpur,Maharashtra,West,2022-10-04,Consumer
+CUST0413,Aisha Sharma,aisha.sharma413@example.com,Jaipur,Rajasthan,North,2023-02-17,Consumer
+CUST0414,Ananya Verma,ananya.verma414@example.com,Mumbai,Maharashtra,West,2023-10-09,Corporate
+CUST0415,Varun Reddy,varun.reddy415@example.com,Hyderabad,Telangana,South,2024-08-27,Corporate
+CUST0416,Aditya Das,aditya.das416@example.com,Kolkata,West Bengal,East,2023-01-27,Corporate
+CUST0417,Karan Rao,karan.rao417@example.com,Mumbai,Maharashtra,West,2023-11-11,Corporate
+CUST0418,Rahul Das,rahul.das418@example.com,Lucknow,Uttar Pradesh,North,2024-06-13,Corporate
+CUST0419,Aisha Verma,aisha.verma419@example.com,Bengaluru,Karnataka,South,2023-11-26,Consumer
+CUST0420,Sanjay Nair,sanjay.nair420@example.com,Chennai,Tamil Nadu,South,2024-01-23,Small Business
+CUST0421,Neha Das,neha.das421@example.com,Pune,Maharashtra,West,2024-05-19,Consumer
+CUST0422,Meera Joshi,meera.joshi422@example.com,Nagpur,Maharashtra,West,2025-01-22,Corporate
+CUST0423,Vikram Patel,vikram.patel423@example.com,Pune,Maharashtra,West,2023-11-03,Small Business
+CUST0424,Kavya Singh,kavya.singh424@example.com,Chennai,Tamil Nadu,South,2024-05-22,Consumer
+CUST0425,Aisha Mehta,aisha.mehta425@example.com,Chennai,Tamil Nadu,South,2022-03-28,Small Business
+CUST0426,Karan Joshi,karan.joshi426@example.com,Bengaluru,Karnataka,South,2023-07-17,Small Business
+CUST0427,Aditya Patel,aditya.patel427@example.com,Kolkata,West Bengal,East,2024-04-11,Corporate
+CUST0428,Varun Das,varun.das428@example.com,Bhubaneswar,Odisha,East,2022-11-24,Consumer
+CUST0429,Rohan Rao,rohan.rao429@example.com,Kochi,Kerala,South,2024-06-16,Consumer
+CUST0430,Rohan Patel,rohan.patel430@example.com,Delhi,Delhi,North,2024-01-21,Corporate
+CUST0431,Ishita Joshi,ishita.joshi431@example.com,Mumbai,Maharashtra,West,2022-11-11,Small Business
+CUST0432,Aisha Mehta,aisha.mehta432@example.com,Lucknow,Uttar Pradesh,North,2024-06-28,Consumer
+CUST0433,Riya Nadar,riya.nadar433@example.com,Hyderabad,Telangana,South,2024-01-22,Corporate
+CUST0434,Vikram Desai,vikram.desai434@example.com,Jaipur,Rajasthan,North,2023-05-27,Consumer
+CUST0435,Aarav Nair,aarav.nair435@example.com,Nagpur,Maharashtra,West,2024-10-19,Small Business
+CUST0436,Ishita Verma,ishita.verma436@example.com,Hyderabad,Telangana,South,2022-08-30,Corporate
+CUST0437,Neha Nair,neha.nair437@example.com,Chennai,Tamil Nadu,South,2023-03-16,Small Business
+CUST0438,Kavya Nair,kavya.nair438@example.com,Chennai,Tamil Nadu,South,2023-02-14,Consumer
+CUST0439,Rohan Rao,rohan.rao439@example.com,Pune,Maharashtra,West,2024-07-14,Consumer
+CUST0440,Aisha Patel,aisha.patel440@example.com,Kolkata,West Bengal,East,2023-10-17,Small Business
+CUST0441,Karan Nair,karan.nair441@example.com,Pune,Maharashtra,West,2025-01-31,Small Business
+CUST0442,Kavya Verma,kavya.verma442@example.com,Jaipur,Rajasthan,North,2022-11-19,Small Business
+CUST0443,Priya Das,priya.das443@example.com,Lucknow,Uttar Pradesh,North,2024-11-07,Consumer
+CUST0444,Rahul Kumar,rahul.kumar444@example.com,Nagpur,Maharashtra,West,2023-04-30,Corporate
+CUST0445,Aarav Mehta,aarav.mehta445@example.com,Hyderabad,Telangana,South,2025-03-18,Corporate
+CUST0446,Aisha Das,aisha.das446@example.com,Hyderabad,Telangana,South,2022-09-23,Small Business
+CUST0447,Arjun Patel,arjun.patel447@example.com,Jaipur,Rajasthan,North,2024-03-26,Small Business
+CUST0448,Sanjay Gupta,sanjay.gupta448@example.com,Bengaluru,Karnataka,South,2024-04-18,Small Business
+CUST0449,Arjun Nadar,arjun.nadar449@example.com,Lucknow,Uttar Pradesh,North,2022-06-01,Corporate
+CUST0450,Aisha Desai,aisha.desai450@example.com,Hyderabad,Telangana,South,2023-12-07,Consumer
+CUST0451,Pooja Desai,pooja.desai451@example.com,Kochi,Kerala,South,2023-01-08,Consumer
+CUST0452,Meera Gupta,meera.gupta452@example.com,Mumbai,Maharashtra,West,2022-09-12,Small Business
+CUST0453,Rohan Singh,rohan.singh453@example.com,Nagpur,Maharashtra,West,2022-11-28,Corporate
+CUST0454,Sneha Mehta,sneha.mehta454@example.com,Hyderabad,Telangana,South,2023-08-05,Consumer
+CUST0455,Neha Kumar,neha.kumar455@example.com,Kolkata,West Bengal,East,2025-02-02,Corporate
+CUST0456,Rohan Desai,rohan.desai456@example.com,Jaipur,Rajasthan,North,2024-12-28,Consumer
+CUST0457,Varun Desai,varun.desai457@example.com,Nagpur,Maharashtra,West,2025-04-04,Consumer
+CUST0458,Priya Desai,priya.desai458@example.com,Kochi,Kerala,South,2023-11-23,Small Business
+CUST0459,Aditya Rao,aditya.rao459@example.com,Mumbai,Maharashtra,West,2022-06-16,Consumer
+CUST0460,Riya Singh,riya.singh460@example.com,Kolkata,West Bengal,East,2023-03-08,Small Business
+CUST0461,Meera Joshi,meera.joshi461@example.com,Kolkata,West Bengal,East,2022-03-04,Corporate
+CUST0462,Pooja Singh,pooja.singh462@example.com,Kolkata,West Bengal,East,2023-09-11,Corporate
+CUST0463,Sneha Das,sneha.das463@example.com,Kolkata,West Bengal,East,2024-04-11,Corporate
+CUST0464,Aisha Patel,aisha.patel464@example.com,Bhubaneswar,Odisha,East,2022-05-03,Consumer
+CUST0465,Aisha Reddy,aisha.reddy465@example.com,Chennai,Tamil Nadu,South,2024-08-09,Consumer
+CUST0466,Vikram Joshi,vikram.joshi466@example.com,Nagpur,Maharashtra,West,2023-10-03,Small Business
+CUST0467,Vikram Nair,vikram.nair467@example.com,Lucknow,Uttar Pradesh,North,2024-03-27,Consumer
+CUST0468,Karan Gupta,karan.gupta468@example.com,Hyderabad,Telangana,South,2022-08-06,Corporate
+CUST0469,Sneha Iyer,sneha.iyer469@example.com,Pune,Maharashtra,West,2023-07-02,Corporate
+CUST0470,Sneha Nadar,sneha.nadar470@example.com,Pune,Maharashtra,West,2022-04-14,Corporate
+CUST0471,Ishita Rao,ishita.rao471@example.com,Kochi,Kerala,South,2024-05-06,Consumer
+CUST0472,Priya Rao,priya.rao472@example.com,Lucknow,Uttar Pradesh,North,2025-03-29,Small Business
+CUST0473,Vikram Kumar,vikram.kumar473@example.com,Nagpur,Maharashtra,West,2024-10-17,Small Business
+CUST0474,Aisha Iyer,aisha.iyer474@example.com,Jaipur,Rajasthan,North,2024-10-15,Consumer
+CUST0475,Arjun Reddy,arjun.reddy475@example.com,Hyderabad,Telangana,South,2024-07-25,Consumer
+CUST0476,Ananya Joshi,ananya.joshi476@example.com,Lucknow,Uttar Pradesh,North,2022-04-10,Consumer
+CUST0477,Kavya Iyer,kavya.iyer477@example.com,Kochi,Kerala,South,2024-08-21,Corporate
+CUST0478,Pooja Sharma,pooja.sharma478@example.com,Pune,Maharashtra,West,2024-06-01,Consumer
+CUST0479,Neha Nair,neha.nair479@example.com,Lucknow,Uttar Pradesh,North,2024-04-05,Corporate
+CUST0480,Aditya Reddy,aditya.reddy480@example.com,Mumbai,Maharashtra,West,2025-03-13,Small Business
+CUST0481,Ananya Mehta,ananya.mehta481@example.com,Hyderabad,Telangana,South,2023-08-15,Consumer
+CUST0482,Ishita Gupta,ishita.gupta482@example.com,Chennai,Tamil Nadu,South,2025-01-31,Corporate
+CUST0483,Nikhil Desai,nikhil.desai483@example.com,Kochi,Kerala,South,2022-09-01,Consumer
+CUST0484,Rahul Reddy,rahul.reddy484@example.com,Lucknow,Uttar Pradesh,North,2023-11-26,Small Business
+CUST0485,Karan Das,karan.das485@example.com,Nagpur,Maharashtra,West,2023-02-12,Small Business
+CUST0486,Varun Reddy,varun.reddy486@example.com,Hyderabad,Telangana,South,2022-03-24,Consumer
+CUST0487,Aditya Nadar,aditya.nadar487@example.com,Bhubaneswar,Odisha,East,2023-11-14,Corporate
+CUST0488,Varun Iyer,varun.iyer488@example.com,Nagpur,Maharashtra,West,2024-11-21,Consumer
+CUST0489,Vikram Verma,vikram.verma489@example.com,Kochi,Kerala,South,2023-10-15,Consumer
+CUST0490,Ishita Joshi,ishita.joshi490@example.com,Bhubaneswar,Odisha,East,2023-09-05,Small Business
+CUST0491,Vikram Gupta,vikram.gupta491@example.com,Hyderabad,Telangana,South,2024-12-26,Corporate
+CUST0492,Riya Singh,riya.singh492@example.com,Chennai,Tamil Nadu,South,2022-02-04,Corporate
+CUST0493,Vikram Desai,vikram.desai493@example.com,Pune,Maharashtra,West,2024-05-03,Small Business
+CUST0494,Kavya Das,kavya.das494@example.com,Bhubaneswar,Odisha,East,2022-02-24,Small Business
+CUST0495,Sanjay Singh,sanjay.singh495@example.com,Kolkata,West Bengal,East,2025-03-30,Small Business
+CUST0496,Sneha Nair,sneha.nair496@example.com,Mumbai,Maharashtra,West,2025-04-10,Corporate
+CUST0497,Priya Gupta,priya.gupta497@example.com,Kolkata,West Bengal,East,2024-02-18,Consumer
+CUST0498,Sneha Sharma,sneha.sharma498@example.com,Kochi,Kerala,South,2022-08-14,Consumer
+CUST0499,Aarav Iyer,aarav.iyer499@example.com,Lucknow,Uttar Pradesh,North,2024-05-07,Consumer
+CUST0500,Meera Nair,meera.nair500@example.com,Delhi,Delhi,North,2024-04-20,Small Business
+CUST0501,Nikhil Verma,nikhil.verma501@example.com,Chennai,Tamil Nadu,South,2022-05-08,Small Business
+CUST0502,Rohan Gupta,rohan.gupta502@example.com,Delhi,Delhi,North,2025-02-22,Corporate
+CUST0503,Sanjay Gupta,sanjay.gupta503@example.com,Bengaluru,Karnataka,South,2023-10-05,Consumer
+CUST0504,Aisha Verma,aisha.verma504@example.com,Hyderabad,Telangana,South,2023-12-03,Small Business
+CUST0505,Karan Desai,karan.desai505@example.com,Bhubaneswar,Odisha,East,2023-06-26,Small Business
+CUST0506,Sanjay Kumar,sanjay.kumar506@example.com,Delhi,Delhi,North,2023-07-26,Small Business
+CUST0507,Kavya Kumar,kavya.kumar507@example.com,Jaipur,Rajasthan,North,2023-08-15,Small Business
+CUST0508,Ananya Nair,ananya.nair508@example.com,Bhubaneswar,Odisha,East,2024-09-28,Corporate
+CUST0509,Sanjay Mehta,sanjay.mehta509@example.com,Hyderabad,Telangana,South,2023-07-15,Corporate
+CUST0510,Rahul Joshi,rahul.joshi510@example.com,Kolkata,West Bengal,East,2025-01-17,Corporate
+CUST0511,Ishita Rao,ishita.rao511@example.com,Lucknow,Uttar Pradesh,North,2022-10-27,Corporate
+CUST0512,Aditya Singh,aditya.singh512@example.com,Bhubaneswar,Odisha,East,2022-06-11,Corporate
+CUST0513,Aisha Desai,aisha.desai513@example.com,Jaipur,Rajasthan,North,2024-09-08,Consumer
+CUST0514,Ananya Rao,,Hyderabad,Telangana,South,2023-07-10,Small Business
+CUST0515,Neha Nadar,neha.nadar515@example.com,Pune,Maharashtra,West,2023-05-06,Consumer
+CUST0516,Aditya Desai,aditya.desai516@example.com,Hyderabad,Telangana,South,2023-04-08,Small Business
+CUST0517,Sneha Sharma,sneha.sharma517@example.com,Pune,Maharashtra,West,2024-04-26,Corporate
+CUST0518,Sanjay Patel,sanjay.patel518@example.com,Kolkata,West Bengal,East,2022-10-09,Consumer
+CUST0519,Pooja Verma,pooja.verma519@example.com,Nagpur,Maharashtra,West,2024-04-13,Small Business
+CUST0520,Sanjay Iyer,sanjay.iyer520@example.com,Kolkata,West Bengal,East,2023-02-13,Corporate
+CUST0521,Vikram Singh,vikram.singh521@example.com,Kolkata,West Bengal,East,2022-05-02,Consumer
+CUST0522,Riya Kumar,,Hyderabad,Telangana,South,2022-03-18,Consumer
+CUST0523,Meera Verma,meera.verma523@example.com,Nagpur,Maharashtra,West,2022-03-16,Corporate
+CUST0524,Sanjay Nadar,sanjay.nadar524@example.com,Bhubaneswar,Odisha,East,2023-08-16,Consumer
+CUST0525,Aarav Singh,aarav.singh525@example.com,Kochi,Kerala,South,2022-08-08,Corporate
+CUST0526,Kavya Iyer,kavya.iyer526@example.com,Kolkata,West Bengal,East,2025-01-17,Small Business
+CUST0527,Sanjay Verma,sanjay.verma527@example.com,Nagpur,Maharashtra,West,2024-10-29,Corporate
+CUST0528,Neha Kumar,neha.kumar528@example.com,Pune,Maharashtra,West,2023-11-09,Consumer
+CUST0529,Aisha Desai,aisha.desai529@example.com,Jaipur,Rajasthan,North,2023-01-17,Consumer
+CUST0530,Vikram Das,vikram.das530@example.com,Jaipur,Rajasthan,North,2025-03-08,Small Business
+CUST0531,Ananya Nadar,ananya.nadar531@example.com,Kochi,Kerala,South,2024-04-10,Corporate
+CUST0532,Varun Mehta,varun.mehta532@example.com,Pune,Maharashtra,West,2024-03-31,Small Business
+CUST0533,Rahul Nadar,rahul.nadar533@example.com,Nagpur,Maharashtra,West,2024-09-04,Corporate
+CUST0534,Sneha Sharma,sneha.sharma534@example.com,Jaipur,Rajasthan,North,2024-02-25,Consumer
+CUST0535,Aisha Das,aisha.das535@example.com,Jaipur,Rajasthan,North,2023-11-07,Corporate
+CUST0536,Riya Nair,riya.nair536@example.com,Kochi,Kerala,South,2022-01-24,Corporate
+CUST0537,Karan Nair,karan.nair537@example.com,Delhi,Delhi,North,2022-05-08,Small Business
+CUST0538,Rahul Iyer,rahul.iyer538@example.com,Jaipur,Rajasthan,North,2022-11-24,Corporate
+CUST0539,Varun Verma,varun.verma539@example.com,Bhubaneswar,Odisha,East,2023-09-29,Small Business
+CUST0540,Rahul Desai,rahul.desai540@example.com,Jaipur,Rajasthan,North,2024-01-23,Small Business
+CUST0541,Sneha Kumar,sneha.kumar541@example.com,Nagpur,Maharashtra,West,2024-09-06,Consumer
+CUST0542,Aisha Nair,aisha.nair542@example.com,Kochi,Kerala,South,2024-02-05,Corporate
+CUST0543,Pooja Verma,pooja.verma543@example.com,Chennai,Tamil Nadu,South,2025-01-05,Small Business
+CUST0544,Ananya Das,ananya.das544@example.com,Delhi,Delhi,North,2022-06-17,Small Business
+CUST0545,Aisha Gupta,aisha.gupta545@example.com,Bhubaneswar,Odisha,East,2024-01-11,Consumer
+CUST0546,Riya Patel,riya.patel546@example.com,Mumbai,Maharashtra,West,2025-01-26,Small Business
+CUST0547,Ananya Joshi,ananya.joshi547@example.com,Hyderabad,Telangana,South,2022-11-03,Consumer
+CUST0548,Vikram Rao,vikram.rao548@example.com,Hyderabad,Telangana,South,2024-06-23,Consumer
+CUST0549,Ananya Nair,ananya.nair549@example.com,Kochi,Kerala,South,2024-09-28,Consumer
+CUST0550,Varun Iyer,varun.iyer550@example.com,Mumbai,Maharashtra,West,2024-07-17,Consumer
+CUST0551,Varun Reddy,varun.reddy551@example.com,Chennai,Tamil Nadu,South,2025-02-28,Consumer
+CUST0552,Pooja Iyer,pooja.iyer552@example.com,Kolkata,West Bengal,East,2023-09-24,Small Business
+CUST0553,Aarav Reddy,aarav.reddy553@example.com,Jaipur,Rajasthan,North,2022-01-07,Small Business
+CUST0554,Ananya Joshi,ananya.joshi554@example.com,Pune,Maharashtra,West,2022-04-03,Corporate
+CUST0555,Karan Nair,karan.nair555@example.com,Pune,Maharashtra,West,2025-01-13,Consumer
+CUST0556,Arjun Verma,arjun.verma556@example.com,Chennai,Tamil Nadu,South,2022-03-06,Corporate
+CUST0557,Meera Nadar,meera.nadar557@example.com,Nagpur,Maharashtra,West,2024-05-10,Corporate
+CUST0558,Ishita Iyer,ishita.iyer558@example.com,Bengaluru,Karnataka,South,2024-02-09,Consumer
+CUST0559,Pooja Nadar,pooja.nadar559@example.com,Kolkata,West Bengal,East,2023-12-14,Consumer
+CUST0560,Priya Gupta,priya.gupta560@example.com,Bengaluru,Karnataka,South,2024-12-19,Consumer
+CUST0561,Sneha Rao,sneha.rao561@example.com,Mumbai,Maharashtra,West,2022-02-16,Corporate
+CUST0562,Aisha Desai,aisha.desai562@example.com,Bhubaneswar,Odisha,East,2025-01-20,Corporate
+CUST0563,Pooja Reddy,pooja.reddy563@example.com,Delhi,Delhi,North,2023-05-22,Corporate
+CUST0564,Karan Nadar,karan.nadar564@example.com,Jaipur,Rajasthan,North,2023-01-22,Small Business
+CUST0565,Rahul Sharma,rahul.sharma565@example.com,Kolkata,West Bengal,East,2024-05-08,Small Business
+CUST0566,Aarav Kumar,aarav.kumar566@example.com,Delhi,Delhi,North,2022-05-18,Consumer
+CUST0567,Nikhil Sharma,nikhil.sharma567@example.com,Chennai,Tamil Nadu,South,2022-04-10,Consumer
+CUST0568,Aditya Reddy,aditya.reddy568@example.com,Chennai,Tamil Nadu,South,2023-04-25,Small Business
+CUST0569,Ananya Das,ananya.das569@example.com,Mumbai,Maharashtra,West,2022-10-14,Small Business
+CUST0570,Kavya Kumar,kavya.kumar570@example.com,Bhubaneswar,Odisha,East,2025-03-25,Corporate
+CUST0571,Riya Joshi,riya.joshi571@example.com,Kolkata,West Bengal,East,2023-10-19,Consumer
+CUST0572,Kavya Verma,kavya.verma572@example.com,Nagpur,Maharashtra,West,2024-12-03,Consumer
+CUST0573,Meera Singh,meera.singh573@example.com,Jaipur,Rajasthan,North,2022-05-05,Small Business
+CUST0574,Riya Verma,riya.verma574@example.com,Bhubaneswar,Odisha,East,2022-12-25,Small Business
+CUST0575,Meera Gupta,meera.gupta575@example.com,Chennai,Tamil Nadu,South,2022-04-07,Corporate
+CUST0576,Ishita Das,ishita.das576@example.com,Hyderabad,Telangana,South,2023-10-15,Small Business
+CUST0577,Meera Reddy,meera.reddy577@example.com,Nagpur,Maharashtra,West,2023-09-07,Corporate
+CUST0578,Priya Das,priya.das578@example.com,Hyderabad,Telangana,South,2024-08-27,Consumer
+CUST0579,Sneha Singh,sneha.singh579@example.com,Bhubaneswar,Odisha,East,2022-10-23,Corporate
+CUST0580,Aditya Gupta,aditya.gupta580@example.com,Bengaluru,Karnataka,South,2024-05-03,Small Business
+CUST0581,Varun Nadar,varun.nadar581@example.com,Bengaluru,Karnataka,South,2023-05-13,Corporate
+CUST0582,Ananya Mehta,ananya.mehta582@example.com,Kolkata,West Bengal,East,2022-06-11,Corporate
+CUST0583,Karan Patel,karan.patel583@example.com,Hyderabad,Telangana,South,2023-01-26,Consumer
+CUST0584,Neha Reddy,neha.reddy584@example.com,Kolkata,West Bengal,East,2022-03-22,Consumer
+CUST0585,Ananya Das,ananya.das585@example.com,Kochi,Kerala,South,2025-02-18,Consumer
+CUST0586,Sanjay Kumar,sanjay.kumar586@example.com,Lucknow,Uttar Pradesh,North,2023-09-13,Consumer
+CUST0587,Ananya Verma,ananya.verma587@example.com,Delhi,Delhi,North,2022-08-29,Small Business
+CUST0588,Sanjay Verma,sanjay.verma588@example.com,Delhi,Delhi,North,2023-02-23,Corporate
+CUST0589,Sneha Gupta,sneha.gupta589@example.com,Lucknow,Uttar Pradesh,North,2023-08-03,Corporate
+CUST0590,Aisha Gupta,aisha.gupta590@example.com,Kolkata,West Bengal,East,2024-01-06,Corporate
+CUST0591,Neha Mehta,neha.mehta591@example.com,Hyderabad,Telangana,South,2024-10-15,Corporate
+CUST0592,Rahul Das,rahul.das592@example.com,Bhubaneswar,Odisha,East,2024-08-19,Corporate
+CUST0593,Ananya Mehta,ananya.mehta593@example.com,Lucknow,Uttar Pradesh,North,2024-04-27,Consumer
+CUST0594,Riya Rao,riya.rao594@example.com,Delhi,Delhi,North,2022-10-26,Consumer
+CUST0595,Neha Gupta,neha.gupta595@example.com,Kochi,Kerala,South,2025-04-01,Small Business
+CUST0596,Meera Singh,meera.singh596@example.com,Nagpur,Maharashtra,West,2023-02-06,Corporate
+CUST0597,Sneha Reddy,sneha.reddy597@example.com,Kochi,Kerala,South,2023-05-19,Corporate
+CUST0598,Pooja Desai,pooja.desai598@example.com,Kolkata,West Bengal,East,2023-11-23,Corporate
+CUST0599,Sanjay Nair,sanjay.nair599@example.com,Kolkata,West Bengal,East,2024-10-01,Corporate
+CUST0600,Priya Nair,priya.nair600@example.com,Lucknow,Uttar Pradesh,North,2022-12-13,Consumer
+CUST0601,Pooja Iyer,pooja.iyer601@example.com,Nagpur,Maharashtra,West,2025-01-15,Small Business
+CUST0602,Aditya Gupta,aditya.gupta602@example.com,Mumbai,Maharashtra,West,2022-06-02,Small Business
+CUST0603,Aditya Das,aditya.das603@example.com,Mumbai,Maharashtra,West,2024-04-24,Consumer
+CUST0604,Sneha Patel,sneha.patel604@example.com,Bhubaneswar,Odisha,East,2022-11-06,Consumer
+CUST0605,Ananya Gupta,ananya.gupta605@example.com,Chennai,Tamil Nadu,South,2024-02-04,Consumer
+CUST0606,Nikhil Desai,nikhil.desai606@example.com,Kolkata,West Bengal,East,2024-09-16,Small Business
+CUST0607,Sanjay Sharma,sanjay.sharma607@example.com,Mumbai,Maharashtra,West,2024-12-25,Small Business
+CUST0608,Meera Sharma,meera.sharma608@example.com,Mumbai,Maharashtra,West,2024-12-20,Small Business
+CUST0609,Neha Gupta,neha.gupta609@example.com,Jaipur,Rajasthan,North,2022-02-05,Small Business
+CUST0610,Meera Das,meera.das610@example.com,Nagpur,Maharashtra,West,2022-08-08,Consumer
+CUST0611,Varun Nadar,varun.nadar611@example.com,Delhi,Delhi,North,2023-01-29,Small Business
+CUST0612,Varun Singh,varun.singh612@example.com,Lucknow,Uttar Pradesh,North,2023-07-02,Corporate
+CUST0613,Arjun Mehta,arjun.mehta613@example.com,Bengaluru,Karnataka,South,2024-07-29,Small Business
+CUST0614,Sneha Nair,sneha.nair614@example.com,Delhi,Delhi,North,2023-09-07,Small Business
+CUST0615,Arjun Desai,arjun.desai615@example.com,Kolkata,West Bengal,East,2022-03-06,Consumer
+CUST0616,Ishita Reddy,ishita.reddy616@example.com,Bengaluru,Karnataka,South,2025-02-05,Corporate
+CUST0617,Aditya Desai,aditya.desai617@example.com,Mumbai,Maharashtra,West,2022-12-17,Consumer
+CUST0618,Sanjay Rao,sanjay.rao618@example.com,Bengaluru,Karnataka,South,2023-11-10,Small Business
+CUST0619,Rahul Verma,rahul.verma619@example.com,Hyderabad,Telangana,South,2022-03-29,Consumer
+CUST0620,Ananya Verma,ananya.verma620@example.com,Bhubaneswar,Odisha,East,2025-03-06,Corporate
+CUST0621,Neha Sharma,neha.sharma621@example.com,Pune,Maharashtra,West,2023-07-29,Small Business
+CUST0622,Riya Desai,riya.desai622@example.com,Mumbai,Maharashtra,West,2023-01-03,Corporate
+CUST0623,Aarav Kumar,aarav.kumar623@example.com,Kochi,Kerala,South,2022-10-23,Small Business
+CUST0624,Ishita Verma,ishita.verma624@example.com,Pune,Maharashtra,West,2023-09-05,Consumer
+CUST0625,Riya Kumar,riya.kumar625@example.com,Kochi,Kerala,South,2024-03-07,Small Business
+CUST0626,Pooja Mehta,pooja.mehta626@example.com,Bengaluru,Karnataka,South,2022-10-14,Small Business
+CUST0627,Arjun Gupta,,Bhubaneswar,Odisha,East,2023-12-10,Consumer
+CUST0628,Rahul Reddy,rahul.reddy628@example.com,Delhi,Delhi,North,2022-06-05,Corporate
+CUST0629,Nikhil Das,nikhil.das629@example.com,Kochi,Kerala,South,2024-03-23,Corporate
+CUST0630,Aarav Desai,aarav.desai630@example.com,Jaipur,Rajasthan,North,2024-07-11,Corporate
+CUST0631,Sneha Mehta,sneha.mehta631@example.com,Hyderabad,Telangana,South,2024-02-08,Corporate
+CUST0632,Priya Desai,priya.desai632@example.com,Kochi,Kerala,South,2024-02-18,Consumer
+CUST0633,Nikhil Singh,nikhil.singh633@example.com,Delhi,Delhi,North,2022-05-31,Consumer
+CUST0634,Neha Nadar,neha.nadar634@example.com,Bengaluru,Karnataka,South,2022-11-12,Small Business
+CUST0635,Ishita Mehta,ishita.mehta635@example.com,Lucknow,Uttar Pradesh,North,2022-08-07,Consumer
+CUST0636,Aarav Singh,aarav.singh636@example.com,Chennai,Tamil Nadu,South,2024-01-08,Corporate
+CUST0637,Rahul Nadar,,Pune,Maharashtra,West,2023-01-19,Corporate
+CUST0638,Aisha Gupta,aisha.gupta638@example.com,Hyderabad,Telangana,South,2024-11-15,Corporate
+CUST0639,Rahul Sharma,rahul.sharma639@example.com,Pune,Maharashtra,West,2023-12-26,Small Business
+CUST0640,Arjun Joshi,arjun.joshi640@example.com,Kochi,Kerala,South,2023-10-27,Corporate
+CUST0641,Aarav Singh,aarav.singh641@example.com,Bengaluru,Karnataka,South,2024-03-05,Consumer
+CUST0642,Pooja Verma,pooja.verma642@example.com,Delhi,Delhi,North,2025-03-17,Small Business
+CUST0643,Priya Desai,priya.desai643@example.com,Bengaluru,Karnataka,South,2022-12-14,Consumer
+CUST0644,Neha Singh,neha.singh644@example.com,Jaipur,Rajasthan,North,2024-10-06,Consumer
+CUST0645,Arjun Nadar,arjun.nadar645@example.com,Bengaluru,Karnataka,South,2023-07-20,Corporate
+CUST0646,Kavya Iyer,kavya.iyer646@example.com,Pune,Maharashtra,West,2024-01-10,Corporate
+CUST0647,Sneha Nair,sneha.nair647@example.com,Kolkata,West Bengal,East,2024-10-12,Small Business
+CUST0648,Nikhil Kumar,nikhil.kumar648@example.com,Chennai,Tamil Nadu,South,2022-08-08,Consumer
+CUST0649,Kavya Sharma,kavya.sharma649@example.com,Bengaluru,Karnataka,South,2023-11-12,Small Business
+CUST0650,Ishita Das,ishita.das650@example.com,Lucknow,Uttar Pradesh,North,2024-06-20,Corporate
+CUST0651,Meera Rao,meera.rao651@example.com,Kolkata,West Bengal,East,2022-10-06,Corporate
+CUST0652,Vikram Joshi,vikram.joshi652@example.com,Bhubaneswar,Odisha,East,2023-02-16,Corporate
+CUST0653,Vikram Nadar,vikram.nadar653@example.com,Bengaluru,Karnataka,South,2023-10-16,Corporate
+CUST0654,Sanjay Joshi,sanjay.joshi654@example.com,Delhi,Delhi,North,2023-10-30,Corporate
+CUST0655,Neha Rao,neha.rao655@example.com,Bengaluru,Karnataka,South,2024-01-18,Consumer
+CUST0656,Riya Kumar,riya.kumar656@example.com,Kochi,Kerala,South,2025-01-22,Consumer
+CUST0657,Pooja Sharma,pooja.sharma657@example.com,Bhubaneswar,Odisha,East,2024-08-03,Small Business
+CUST0658,Ananya Iyer,ananya.iyer658@example.com,Jaipur,Rajasthan,North,2022-05-22,Corporate
+CUST0659,Sanjay Nadar,sanjay.nadar659@example.com,Kolkata,West Bengal,East,2023-09-13,Consumer
+CUST0660,Neha Desai,neha.desai660@example.com,Nagpur,Maharashtra,West,2024-05-16,Corporate
+CUST0661,Arjun Iyer,,Kochi,Kerala,South,2024-09-08,Small Business
+CUST0662,Ishita Gupta,ishita.gupta662@example.com,Hyderabad,Telangana,South,2024-05-06,Small Business
+CUST0663,Aditya Das,aditya.das663@example.com,Lucknow,Uttar Pradesh,North,2025-01-04,Small Business
+CUST0664,Arjun Patel,arjun.patel664@example.com,Delhi,Delhi,North,2023-12-29,Consumer
+CUST0665,Nikhil Sharma,nikhil.sharma665@example.com,Kochi,Kerala,South,2024-03-29,Corporate
+CUST0666,Meera Patel,meera.patel666@example.com,Mumbai,Maharashtra,West,2022-07-21,Corporate
+CUST0667,Sneha Gupta,sneha.gupta667@example.com,Bhubaneswar,Odisha,East,2024-11-28,Small Business
+CUST0668,Riya Nair,riya.nair668@example.com,Kochi,Kerala,South,2023-03-29,Corporate
+CUST0669,Karan Reddy,karan.reddy669@example.com,Chennai,Tamil Nadu,South,2024-10-21,Consumer
+CUST0670,Karan Sharma,karan.sharma670@example.com,Chennai,Tamil Nadu,South,2022-08-03,Corporate
+CUST0671,Meera Verma,meera.verma671@example.com,Pune,Maharashtra,West,2022-08-26,Small Business
+CUST0672,Rohan Mehta,rohan.mehta672@example.com,Jaipur,Rajasthan,North,2023-12-04,Corporate
+CUST0673,Ananya Gupta,ananya.gupta673@example.com,Chennai,Tamil Nadu,South,2023-12-15,Corporate
+CUST0674,Rahul Iyer,rahul.iyer674@example.com,Bhubaneswar,Odisha,East,2024-07-15,Corporate
+CUST0675,Arjun Singh,arjun.singh675@example.com,Mumbai,Maharashtra,West,2022-08-24,Consumer
+CUST0676,Vikram Desai,vikram.desai676@example.com,Pune,Maharashtra,West,2022-12-03,Small Business
+CUST0677,Sneha Gupta,sneha.gupta677@example.com,Nagpur,Maharashtra,West,2025-02-04,Consumer
+CUST0678,Vikram Gupta,vikram.gupta678@example.com,Bengaluru,Karnataka,South,2024-08-04,Consumer
+CUST0679,Ishita Desai,,Nagpur,Maharashtra,West,2023-01-17,Small Business
+CUST0680,Meera Reddy,meera.reddy680@example.com,Mumbai,Maharashtra,West,2023-02-09,Corporate
+CUST0681,Riya Reddy,riya.reddy681@example.com,Bengaluru,Karnataka,South,2022-01-10,Small Business
+CUST0682,Ananya Kumar,ananya.kumar682@example.com,Jaipur,Rajasthan,North,2022-05-09,Small Business
+CUST0683,Rahul Das,rahul.das683@example.com,Hyderabad,Telangana,South,2023-01-18,Corporate
+CUST0684,Vikram Kumar,vikram.kumar684@example.com,Chennai,Tamil Nadu,South,2022-08-22,Corporate
+CUST0685,Sanjay Gupta,sanjay.gupta685@example.com,Kolkata,West Bengal,East,2023-10-04,Small Business
+CUST0686,Ishita Joshi,ishita.joshi686@example.com,Bengaluru,Karnataka,South,2022-08-22,Corporate
+CUST0687,Karan Rao,karan.rao687@example.com,Chennai,Tamil Nadu,South,2022-12-20,Small Business
+CUST0688,Kavya Verma,kavya.verma688@example.com,Kochi,Kerala,South,2022-06-23,Small Business
+CUST0689,Rohan Mehta,rohan.mehta689@example.com,Pune,Maharashtra,West,2023-05-04,Corporate
+CUST0690,Rahul Nadar,rahul.nadar690@example.com,Lucknow,Uttar Pradesh,North,2022-10-17,Small Business
+CUST0691,Ishita Reddy,ishita.reddy691@example.com,Kochi,Kerala,South,2022-10-10,Small Business
+CUST0692,Ishita Reddy,ishita.reddy692@example.com,Nagpur,Maharashtra,West,2024-09-23,Small Business
+CUST0693,Pooja Nair,pooja.nair693@example.com,Kolkata,West Bengal,East,2022-12-21,Small Business
+CUST0694,Priya Iyer,priya.iyer694@example.com,Jaipur,Rajasthan,North,2022-10-15,Consumer
+CUST0695,Vikram Rao,vikram.rao695@example.com,Chennai,Tamil Nadu,South,2022-04-20,Corporate
+CUST0696,Aarav Iyer,aarav.iyer696@example.com,Nagpur,Maharashtra,West,2023-02-04,Corporate
+CUST0697,Pooja Gupta,pooja.gupta697@example.com,Kolkata,West Bengal,East,2024-10-10,Corporate
+CUST0698,Sanjay Reddy,sanjay.reddy698@example.com,Bhubaneswar,Odisha,East,2024-06-28,Corporate
+CUST0699,Priya Patel,priya.patel699@example.com,Kochi,Kerala,South,2022-03-05,Consumer
+CUST0700,Kavya Sharma,kavya.sharma700@example.com,Jaipur,Rajasthan,North,2023-04-06,Small Business
+CUST0701,Kavya Nadar,kavya.nadar701@example.com,Chennai,Tamil Nadu,South,2025-03-04,Small Business
+CUST0702,Sanjay Gupta,sanjay.gupta702@example.com,Hyderabad,Telangana,South,2022-08-20,Small Business
+CUST0703,Rahul Singh,rahul.singh703@example.com,Hyderabad,Telangana,South,2024-01-22,Small Business
+CUST0704,Aditya Das,aditya.das704@example.com,Bhubaneswar,Odisha,East,2024-06-22,Small Business
+CUST0705,Ananya Reddy,ananya.reddy705@example.com,Pune,Maharashtra,West,2023-05-22,Corporate
+CUST0706,Aditya Iyer,aditya.iyer706@example.com,Jaipur,Rajasthan,North,2023-12-15,Consumer
+CUST0707,Aisha Rao,aisha.rao707@example.com,Pune,Maharashtra,West,2023-05-01,Consumer
+CUST0708,Riya Nair,riya.nair708@example.com,Lucknow,Uttar Pradesh,North,2024-05-26,Consumer
+CUST0709,Nikhil Nadar,nikhil.nadar709@example.com,Delhi,Delhi,North,2023-02-28,Consumer
+CUST0710,Riya Mehta,riya.mehta710@example.com,Hyderabad,Telangana,South,2023-07-30,Small Business
+CUST0711,Pooja Nadar,pooja.nadar711@example.com,Lucknow,Uttar Pradesh,North,2023-08-23,Corporate
+CUST0712,Riya Singh,riya.singh712@example.com,Hyderabad,Telangana,South,2022-07-15,Consumer
+CUST0713,Meera Verma,meera.verma713@example.com,Mumbai,Maharashtra,West,2023-07-22,Small Business
+CUST0714,Rohan Nair,rohan.nair714@example.com,Nagpur,Maharashtra,West,2023-05-27,Consumer
+CUST0715,Vikram Rao,vikram.rao715@example.com,Delhi,Delhi,North,2024-03-15,Corporate
+CUST0716,Rohan Joshi,rohan.joshi716@example.com,Kolkata,West Bengal,East,2023-07-05,Small Business
+CUST0717,Meera Reddy,meera.reddy717@example.com,Chennai,Tamil Nadu,South,2022-06-04,Small Business
+CUST0718,Arjun Reddy,arjun.reddy718@example.com,Hyderabad,Telangana,South,2023-07-24,Small Business
+CUST0719,Karan Iyer,karan.iyer719@example.com,Chennai,Tamil Nadu,South,2023-11-02,Small Business
+CUST0720,Aarav Rao,aarav.rao720@example.com,Bhubaneswar,Odisha,East,2022-07-10,Small Business
+CUST0721,Aisha Desai,aisha.desai721@example.com,Kolkata,West Bengal,East,2024-01-04,Consumer
+CUST0722,Pooja Reddy,pooja.reddy722@example.com,Delhi,Delhi,North,2024-05-29,Consumer
+CUST0723,Sanjay Singh,sanjay.singh723@example.com,Lucknow,Uttar Pradesh,North,2023-08-04,Corporate
+CUST0724,Pooja Joshi,pooja.joshi724@example.com,Nagpur,Maharashtra,West,2025-03-05,Corporate
+CUST0725,Vikram Verma,vikram.verma725@example.com,Kolkata,West Bengal,East,2022-04-10,Consumer
+CUST0726,Rahul Desai,rahul.desai726@example.com,Chennai,Tamil Nadu,South,2022-02-03,Consumer
+CUST0727,Priya Iyer,priya.iyer727@example.com,Chennai,Tamil Nadu,South,2022-01-02,Corporate
+CUST0728,Ananya Nair,ananya.nair728@example.com,Nagpur,Maharashtra,West,2023-09-11,Consumer
+CUST0729,Neha Patel,neha.patel729@example.com,Kolkata,West Bengal,East,2024-01-09,Corporate
+CUST0730,Arjun Mehta,arjun.mehta730@example.com,Kolkata,West Bengal,East,2022-12-05,Consumer
+CUST0731,Ishita Desai,ishita.desai731@example.com,Jaipur,Rajasthan,North,2023-04-25,Corporate
+CUST0732,Arjun Nair,arjun.nair732@example.com,Pune,Maharashtra,West,2022-01-03,Consumer
+CUST0733,Sanjay Patel,sanjay.patel733@example.com,Nagpur,Maharashtra,West,2023-04-09,Small Business
+CUST0734,Aisha Sharma,aisha.sharma734@example.com,Mumbai,Maharashtra,West,2023-12-05,Consumer
+CUST0735,Meera Nair,meera.nair735@example.com,Nagpur,Maharashtra,West,2024-09-05,Consumer
+CUST0736,Sneha Reddy,sneha.reddy736@example.com,Pune,Maharashtra,West,2022-07-29,Consumer
+CUST0737,Vikram Mehta,vikram.mehta737@example.com,Jaipur,Rajasthan,North,2022-10-08,Corporate
+CUST0738,Rohan Desai,,Kolkata,West Bengal,East,2022-10-20,Consumer
+CUST0739,Varun Joshi,varun.joshi739@example.com,Mumbai,Maharashtra,West,2022-12-03,Corporate
+CUST0740,Karan Nair,karan.nair740@example.com,Delhi,Delhi,North,2022-11-07,Corporate
+CUST0741,Nikhil Desai,,Chennai,Tamil Nadu,South,2023-03-21,Consumer
+CUST0742,Rahul Nadar,rahul.nadar742@example.com,Pune,Maharashtra,West,2024-02-26,Corporate
+CUST0743,Meera Mehta,meera.mehta743@example.com,Nagpur,Maharashtra,West,2023-05-23,Corporate
+CUST0744,Arjun Kumar,arjun.kumar744@example.com,Hyderabad,Telangana,South,2023-08-07,Small Business
+CUST0745,Aarav Rao,aarav.rao745@example.com,Kolkata,West Bengal,East,2023-09-10,Consumer
+CUST0746,Varun Joshi,varun.joshi746@example.com,Hyderabad,Telangana,South,2023-01-22,Small Business
+CUST0747,Ishita Singh,ishita.singh747@example.com,Kolkata,West Bengal,East,2022-04-22,Consumer
+CUST0748,Sanjay Reddy,sanjay.reddy748@example.com,Pune,Maharashtra,West,2023-05-09,Corporate
+CUST0749,Nikhil Patel,nikhil.patel749@example.com,Hyderabad,Telangana,South,2022-01-25,Corporate
+CUST0750,Vikram Nadar,vikram.nadar750@example.com,Bengaluru,Karnataka,South,2025-03-10,Corporate
+CUST0751,Karan Gupta,karan.gupta751@example.com,Kolkata,West Bengal,East,2022-12-20,Corporate
+CUST0752,Arjun Sharma,arjun.sharma752@example.com,Kochi,Kerala,South,2022-05-19,Consumer
+CUST0753,Neha Kumar,neha.kumar753@example.com,Mumbai,Maharashtra,West,2022-05-04,Corporate
+CUST0754,Varun Singh,varun.singh754@example.com,Kolkata,West Bengal,East,2024-10-23,Corporate
+CUST0755,Meera Nair,meera.nair755@example.com,Bengaluru,Karnataka,South,2022-06-18,Small Business
+CUST0756,Pooja Gupta,pooja.gupta756@example.com,Kochi,Kerala,South,2022-11-09,Corporate
+CUST0757,Arjun Singh,arjun.singh757@example.com,Pune,Maharashtra,West,2024-11-13,Consumer
+CUST0758,Rohan Gupta,rohan.gupta758@example.com,Lucknow,Uttar Pradesh,North,2024-03-11,Small Business
+CUST0759,Arjun Singh,arjun.singh759@example.com,Bhubaneswar,Odisha,East,2024-06-14,Small Business
+CUST0760,Sneha Sharma,sneha.sharma760@example.com,Delhi,Delhi,North,2022-06-26,Corporate
+CUST0761,Rahul Iyer,rahul.iyer761@example.com,Kochi,Kerala,South,2022-04-23,Corporate
+CUST0762,Priya Patel,,Mumbai,Maharashtra,West,2022-10-09,Small Business
+CUST0763,Aarav Nadar,aarav.nadar763@example.com,Chennai,Tamil Nadu,South,2023-12-12,Small Business
+CUST0764,Varun Das,varun.das764@example.com,Bhubaneswar,Odisha,East,2023-06-15,Consumer
+CUST0765,Karan Nadar,karan.nadar765@example.com,Bhubaneswar,Odisha,East,2023-07-05,Small Business
+CUST0766,Rahul Das,rahul.das766@example.com,Mumbai,Maharashtra,West,2023-11-18,Corporate
+CUST0767,Neha Gupta,neha.gupta767@example.com,Pune,Maharashtra,West,2023-06-23,Small Business
+CUST0768,Riya Desai,riya.desai768@example.com,Pune,Maharashtra,West,2024-10-13,Corporate
+CUST0769,Varun Mehta,varun.mehta769@example.com,Mumbai,Maharashtra,West,2024-10-20,Small Business
+CUST0770,Priya Mehta,priya.mehta770@example.com,Nagpur,Maharashtra,West,2023-06-07,Consumer
+CUST0771,Riya Desai,riya.desai771@example.com,Bhubaneswar,Odisha,East,2022-08-25,Consumer
+CUST0772,Varun Sharma,varun.sharma772@example.com,Mumbai,Maharashtra,West,2022-01-26,Consumer
+CUST0773,Aditya Iyer,aditya.iyer773@example.com,Lucknow,Uttar Pradesh,North,2024-02-24,Consumer
+CUST0774,Priya Verma,priya.verma774@example.com,Mumbai,Maharashtra,West,2025-02-06,Small Business
+CUST0775,Meera Kumar,meera.kumar775@example.com,Lucknow,Uttar Pradesh,North,2023-05-24,Corporate
+CUST0776,Vikram Singh,vikram.singh776@example.com,Pune,Maharashtra,West,2025-03-16,Corporate
+CUST0777,Rahul Gupta,rahul.gupta777@example.com,Kolkata,West Bengal,East,2022-04-18,Consumer
+CUST0778,Sneha Das,sneha.das778@example.com,Hyderabad,Telangana,South,2022-04-05,Corporate
+CUST0779,Arjun Verma,arjun.verma779@example.com,Chennai,Tamil Nadu,South,2023-08-02,Corporate
+CUST0780,Vikram Patel,vikram.patel780@example.com,Hyderabad,Telangana,South,2024-07-24,Consumer
+CUST0781,Karan Kumar,karan.kumar781@example.com,Jaipur,Rajasthan,North,2025-02-28,Corporate
+CUST0782,Nikhil Kumar,nikhil.kumar782@example.com,Chennai,Tamil Nadu,South,2024-01-25,Small Business
+CUST0783,Sanjay Das,sanjay.das783@example.com,Delhi,Delhi,North,2025-01-24,Consumer
+CUST0784,Rohan Sharma,rohan.sharma784@example.com,Bengaluru,Karnataka,South,2022-02-18,Consumer
+CUST0785,Pooja Mehta,pooja.mehta785@example.com,Kolkata,West Bengal,East,2022-01-20,Corporate
+CUST0786,Aarav Das,aarav.das786@example.com,Kolkata,West Bengal,East,2024-02-10,Small Business
+CUST0787,Kavya Patel,kavya.patel787@example.com,Delhi,Delhi,North,2024-12-21,Consumer
+CUST0788,Meera Iyer,meera.iyer788@example.com,Mumbai,Maharashtra,West,2022-10-19,Small Business
+CUST0789,Neha Patel,neha.patel789@example.com,Mumbai,Maharashtra,West,2023-04-20,Small Business
+CUST0790,Meera Nair,meera.nair790@example.com,Lucknow,Uttar Pradesh,North,2024-07-27,Small Business
+CUST0791,Arjun Joshi,arjun.joshi791@example.com,Pune,Maharashtra,West,2024-11-01,Consumer
+CUST0792,Ishita Patel,ishita.patel792@example.com,Kochi,Kerala,South,2025-03-08,Consumer
+CUST0793,Meera Desai,meera.desai793@example.com,Nagpur,Maharashtra,West,2023-04-30,Corporate
+CUST0794,Neha Rao,neha.rao794@example.com,Lucknow,Uttar Pradesh,North,2024-03-15,Small Business
+CUST0795,Vikram Mehta,vikram.mehta795@example.com,Chennai,Tamil Nadu,South,2023-07-11,Consumer
+CUST0796,Arjun Kumar,arjun.kumar796@example.com,Nagpur,Maharashtra,West,2025-04-12,Consumer
+CUST0797,Rohan Patel,rohan.patel797@example.com,Nagpur,Maharashtra,West,2024-07-09,Corporate
+CUST0798,Vikram Reddy,vikram.reddy798@example.com,Pune,Maharashtra,West,2025-01-02,Corporate
+CUST0799,Ananya Iyer,ananya.iyer799@example.com,Jaipur,Rajasthan,North,2024-08-06,Corporate
+CUST0800,Rahul Patel,rahul.patel800@example.com,Nagpur,Maharashtra,West,2023-09-16,Small Business
+CUST0801,Nikhil Sharma,nikhil.sharma801@example.com,Delhi,Delhi,North,2023-11-03,Consumer
+CUST0802,Arjun Nair,arjun.nair802@example.com,Delhi,Delhi,North,2023-12-30,Corporate
+CUST0803,Varun Sharma,varun.sharma803@example.com,Kolkata,West Bengal,East,2023-09-05,Corporate
+CUST0804,Priya Sharma,priya.sharma804@example.com,Bengaluru,Karnataka,South,2024-07-15,Small Business
+CUST0805,Pooja Kumar,pooja.kumar805@example.com,Pune,Maharashtra,West,2024-08-04,Consumer
+CUST0806,Rohan Patel,rohan.patel806@example.com,Mumbai,Maharashtra,West,2022-05-07,Consumer
+CUST0807,Rohan Kumar,rohan.kumar807@example.com,Bengaluru,Karnataka,South,2024-02-02,Small Business
+CUST0808,Arjun Joshi,arjun.joshi808@example.com,Kochi,Kerala,South,2023-06-15,Consumer
+CUST0809,Aarav Patel,aarav.patel809@example.com,Delhi,Delhi,North,2024-06-27,Consumer
+CUST0810,Arjun Verma,arjun.verma810@example.com,Lucknow,Uttar Pradesh,North,2022-09-08,Consumer
+CUST0811,Aisha Sharma,aisha.sharma811@example.com,Nagpur,Maharashtra,West,2025-03-21,Corporate
+CUST0812,Ishita Iyer,,Mumbai,Maharashtra,West,2024-02-23,Small Business
+CUST0813,Meera Nadar,meera.nadar813@example.com,Lucknow,Uttar Pradesh,North,2023-03-16,Consumer
+CUST0814,Neha Singh,neha.singh814@example.com,Chennai,Tamil Nadu,South,2022-11-01,Consumer
+CUST0815,Nikhil Joshi,nikhil.joshi815@example.com,Kochi,Kerala,South,2023-05-19,Small Business
+CUST0816,Kavya Iyer,kavya.iyer816@example.com,Bengaluru,Karnataka,South,2025-02-01,Corporate
+CUST0817,Aditya Patel,aditya.patel817@example.com,Jaipur,Rajasthan,North,2024-02-24,Consumer
+CUST0818,Meera Kumar,meera.kumar818@example.com,Kolkata,West Bengal,East,2024-12-12,Consumer
+CUST0819,Pooja Das,pooja.das819@example.com,Mumbai,Maharashtra,West,2024-02-23,Small Business
+CUST0820,Karan Iyer,karan.iyer820@example.com,Hyderabad,Telangana,South,2024-09-19,Corporate
+CUST0821,Riya Gupta,riya.gupta821@example.com,Lucknow,Uttar Pradesh,North,2024-03-06,Corporate
+CUST0822,Priya Sharma,priya.sharma822@example.com,Lucknow,Uttar Pradesh,North,2023-03-25,Consumer
+CUST0823,Neha Sharma,neha.sharma823@example.com,Chennai,Tamil Nadu,South,2024-12-20,Corporate
+CUST0824,Riya Kumar,riya.kumar824@example.com,Nagpur,Maharashtra,West,2022-07-25,Consumer
+CUST0825,Sneha Singh,sneha.singh825@example.com,Hyderabad,Telangana,South,2022-04-25,Consumer
+CUST0826,Riya Rao,riya.rao826@example.com,Bengaluru,Karnataka,South,2023-12-28,Consumer
+CUST0827,Priya Kumar,priya.kumar827@example.com,Kochi,Kerala,South,2023-10-14,Small Business
+CUST0828,Karan Verma,karan.verma828@example.com,Kochi,Kerala,South,2022-02-27,Small Business
+CUST0829,Karan Joshi,karan.joshi829@example.com,Kochi,Kerala,South,2022-10-19,Small Business
+CUST0830,Ananya Rao,ananya.rao830@example.com,Chennai,Tamil Nadu,South,2025-01-15,Corporate
+CUST0831,Priya Iyer,priya.iyer831@example.com,Mumbai,Maharashtra,West,2022-07-04,Consumer
+CUST0832,Sneha Joshi,sneha.joshi832@example.com,Delhi,Delhi,North,2022-02-10,Small Business
+CUST0833,Sanjay Sharma,sanjay.sharma833@example.com,Lucknow,Uttar Pradesh,North,2023-02-17,Consumer
+CUST0834,Vikram Nair,vikram.nair834@example.com,Nagpur,Maharashtra,West,2023-10-25,Consumer
+CUST0835,Aarav Nadar,aarav.nadar835@example.com,Kochi,Kerala,South,2022-10-18,Consumer
+CUST0836,Varun Rao,varun.rao836@example.com,Lucknow,Uttar Pradesh,North,2022-05-29,Corporate
+CUST0837,Ishita Joshi,ishita.joshi837@example.com,Pune,Maharashtra,West,2023-11-21,Corporate
+CUST0838,Vikram Nadar,vikram.nadar838@example.com,Nagpur,Maharashtra,West,2024-06-13,Small Business
+CUST0839,Sanjay Desai,sanjay.desai839@example.com,Lucknow,Uttar Pradesh,North,2022-12-23,Small Business
+CUST0840,Pooja Nair,pooja.nair840@example.com,Kochi,Kerala,South,2024-01-01,Consumer
+CUST0841,Riya Rao,riya.rao841@example.com,Nagpur,Maharashtra,West,2024-02-14,Corporate
+CUST0842,Kavya Nadar,kavya.nadar842@example.com,Nagpur,Maharashtra,West,2022-01-04,Small Business
+CUST0843,Riya Reddy,riya.reddy843@example.com,Kochi,Kerala,South,2022-03-08,Consumer
+CUST0844,Nikhil Mehta,nikhil.mehta844@example.com,Kochi,Kerala,South,2023-03-29,Small Business
+CUST0845,Riya Patel,riya.patel845@example.com,Chennai,Tamil Nadu,South,2022-10-16,Corporate
+CUST0846,Arjun Kumar,arjun.kumar846@example.com,Lucknow,Uttar Pradesh,North,2023-10-17,Consumer
+CUST0847,Arjun Rao,arjun.rao847@example.com,Bhubaneswar,Odisha,East,2023-11-19,Corporate
+CUST0848,Aarav Singh,aarav.singh848@example.com,Delhi,Delhi,North,2023-05-27,Small Business
+CUST0849,Arjun Mehta,arjun.mehta849@example.com,Jaipur,Rajasthan,North,2022-08-10,Small Business
+CUST0850,Aarav Sharma,aarav.sharma850@example.com,Bengaluru,Karnataka,South,2024-06-16,Small Business
+CUST0851,Meera Nadar,meera.nadar851@example.com,Bengaluru,Karnataka,South,2024-10-06,Corporate
+CUST0852,Karan Gupta,karan.gupta852@example.com,Bengaluru,Karnataka,South,2022-07-27,Corporate
+CUST0853,Riya Desai,riya.desai853@example.com,Kolkata,West Bengal,East,2023-04-07,Consumer
+CUST0854,Aisha Patel,aisha.patel854@example.com,Mumbai,Maharashtra,West,2023-08-27,Consumer
+CUST0855,Vikram Singh,vikram.singh855@example.com,Pune,Maharashtra,West,2022-06-01,Corporate
+CUST0856,Priya Verma,priya.verma856@example.com,Bengaluru,Karnataka,South,2022-11-26,Small Business
+CUST0857,Arjun Gupta,arjun.gupta857@example.com,Pune,Maharashtra,West,2023-11-24,Small Business
+CUST0858,Nikhil Verma,nikhil.verma858@example.com,Chennai,Tamil Nadu,South,2022-03-05,Corporate
+CUST0859,Priya Joshi,priya.joshi859@example.com,Bengaluru,Karnataka,South,2022-11-18,Consumer
+CUST0860,Rahul Mehta,,Delhi,Delhi,North,2023-01-25,Corporate
+CUST0861,Pooja Nair,pooja.nair861@example.com,Bhubaneswar,Odisha,East,2025-01-11,Corporate
+CUST0862,Kavya Singh,kavya.singh862@example.com,Delhi,Delhi,North,2022-07-16,Consumer
+CUST0863,Ishita Joshi,ishita.joshi863@example.com,Hyderabad,Telangana,South,2024-10-02,Consumer
+CUST0864,Aditya Mehta,aditya.mehta864@example.com,Mumbai,Maharashtra,West,2024-05-25,Consumer
+CUST0865,Kavya Rao,kavya.rao865@example.com,Kolkata,West Bengal,East,2024-09-10,Consumer
+CUST0866,Rahul Sharma,rahul.sharma866@example.com,Delhi,Delhi,North,2022-12-16,Small Business
+CUST0867,Kavya Patel,kavya.patel867@example.com,Chennai,Tamil Nadu,South,2022-08-25,Corporate
+CUST0868,Ishita Iyer,ishita.iyer868@example.com,Chennai,Tamil Nadu,South,2023-06-27,Consumer
+CUST0869,Pooja Reddy,pooja.reddy869@example.com,Nagpur,Maharashtra,West,2024-01-30,Corporate
+CUST0870,Karan Nadar,karan.nadar870@example.com,Chennai,Tamil Nadu,South,2022-04-02,Corporate
+CUST0871,Aisha Iyer,aisha.iyer871@example.com,Jaipur,Rajasthan,North,2023-04-09,Corporate
+CUST0872,Riya Sharma,riya.sharma872@example.com,Nagpur,Maharashtra,West,2022-07-18,Consumer
+CUST0873,Karan Das,karan.das873@example.com,Hyderabad,Telangana,South,2024-04-27,Small Business
+CUST0874,Sneha Gupta,sneha.gupta874@example.com,Mumbai,Maharashtra,West,2024-03-03,Small Business
+CUST0875,Meera Gupta,meera.gupta875@example.com,Kolkata,West Bengal,East,2024-08-30,Small Business
+CUST0876,Sneha Iyer,sneha.iyer876@example.com,Jaipur,Rajasthan,North,2022-06-11,Corporate
+CUST0877,Aditya Gupta,aditya.gupta877@example.com,Kochi,Kerala,South,2024-11-24,Small Business
+CUST0878,Nikhil Nadar,nikhil.nadar878@example.com,Pune,Maharashtra,West,2024-07-08,Consumer
+CUST0879,Priya Kumar,priya.kumar879@example.com,Delhi,Delhi,North,2022-09-16,Consumer
+CUST0880,Meera Patel,meera.patel880@example.com,Kolkata,West Bengal,East,2024-06-10,Consumer
+CUST0881,Rohan Rao,rohan.rao881@example.com,Kochi,Kerala,South,2023-06-13,Corporate
+CUST0882,Arjun Patel,arjun.patel882@example.com,Bengaluru,Karnataka,South,2025-02-13,Corporate
+CUST0883,Pooja Mehta,pooja.mehta883@example.com,Jaipur,Rajasthan,North,2024-11-30,Corporate
+CUST0884,Aarav Das,,Bhubaneswar,Odisha,East,2024-12-06,Corporate
+CUST0885,Rahul Reddy,rahul.reddy885@example.com,Nagpur,Maharashtra,West,2022-10-31,Small Business
+CUST0886,Riya Joshi,riya.joshi886@example.com,Pune,Maharashtra,West,2022-08-05,Small Business
+CUST0887,Rahul Das,rahul.das887@example.com,Jaipur,Rajasthan,North,2025-01-01,Corporate
+CUST0888,Meera Singh,meera.singh888@example.com,Bengaluru,Karnataka,South,2024-09-21,Small Business
+CUST0889,Nikhil Iyer,nikhil.iyer889@example.com,Mumbai,Maharashtra,West,2022-12-19,Corporate
+CUST0890,Ishita Nadar,ishita.nadar890@example.com,Kochi,Kerala,South,2024-04-02,Consumer
+CUST0891,Ishita Verma,ishita.verma891@example.com,Lucknow,Uttar Pradesh,North,2023-05-02,Consumer
+CUST0892,Sanjay Verma,sanjay.verma892@example.com,Jaipur,Rajasthan,North,2024-02-02,Consumer
+CUST0893,Vikram Rao,vikram.rao893@example.com,Jaipur,Rajasthan,North,2023-09-29,Corporate
+CUST0894,Sanjay Rao,sanjay.rao894@example.com,Bhubaneswar,Odisha,East,2022-07-21,Consumer
+CUST0895,Rohan Singh,rohan.singh895@example.com,Bhubaneswar,Odisha,East,2024-06-26,Corporate
+CUST0896,Neha Nair,neha.nair896@example.com,Bengaluru,Karnataka,South,2022-07-02,Consumer
+CUST0897,Aisha Kumar,aisha.kumar897@example.com,Bengaluru,Karnataka,South,2024-09-19,Small Business
+CUST0898,Karan Rao,karan.rao898@example.com,Mumbai,Maharashtra,West,2024-11-21,Consumer
+CUST0899,Arjun Singh,arjun.singh899@example.com,Bhubaneswar,Odisha,East,2024-11-03,Corporate
+CUST0900,Rohan Das,,Hyderabad,Telangana,South,2025-03-10,Consumer
+CUST0901,Priya Kumar,priya.kumar901@example.com,Delhi,Delhi,North,2022-04-29,Consumer
+CUST0902,Aditya Iyer,aditya.iyer902@example.com,Mumbai,Maharashtra,West,2024-01-09,Small Business
+CUST0903,Ananya Singh,ananya.singh903@example.com,Lucknow,Uttar Pradesh,North,2024-08-08,Small Business
+CUST0904,Ishita Desai,ishita.desai904@example.com,Pune,Maharashtra,West,2022-03-04,Consumer
+CUST0905,Karan Iyer,karan.iyer905@example.com,Kochi,Kerala,South,2024-07-02,Consumer
+CUST0906,Sanjay Joshi,sanjay.joshi906@example.com,Hyderabad,Telangana,South,2023-12-18,Corporate
+CUST0907,Priya Rao,priya.rao907@example.com,Jaipur,Rajasthan,North,2022-07-05,Corporate
+CUST0908,Aarav Reddy,aarav.reddy908@example.com,Mumbai,Maharashtra,West,2022-11-30,Small Business
+CUST0909,Ananya Rao,ananya.rao909@example.com,Delhi,Delhi,North,2023-04-07,Small Business
+CUST0910,Ananya Singh,ananya.singh910@example.com,Kolkata,West Bengal,East,2024-04-18,Small Business
+CUST0911,Aarav Rao,aarav.rao911@example.com,Kolkata,West Bengal,East,2022-01-19,Corporate
+CUST0912,Rohan Desai,rohan.desai912@example.com,Nagpur,Maharashtra,West,2022-01-18,Consumer
+CUST0913,Neha Joshi,neha.joshi913@example.com,Jaipur,Rajasthan,North,2023-07-18,Corporate
+CUST0914,Ishita Rao,ishita.rao914@example.com,Lucknow,Uttar Pradesh,North,2024-07-29,Corporate
+CUST0915,Ananya Iyer,ananya.iyer915@example.com,Jaipur,Rajasthan,North,2024-12-02,Small Business
+CUST0916,Ishita Joshi,ishita.joshi916@example.com,Pune,Maharashtra,West,2022-01-16,Small Business
+CUST0917,Karan Gupta,karan.gupta917@example.com,Kolkata,West Bengal,East,2023-08-02,Corporate
+CUST0918,Rahul Iyer,rahul.iyer918@example.com,Pune,Maharashtra,West,2023-11-20,Corporate
+CUST0919,Vikram Rao,vikram.rao919@example.com,Jaipur,Rajasthan,North,2023-06-19,Small Business
+CUST0920,Kavya Kumar,kavya.kumar920@example.com,Nagpur,Maharashtra,West,2024-11-25,Consumer
+CUST0921,Aditya Das,aditya.das921@example.com,Kochi,Kerala,South,2024-04-07,Small Business
+CUST0922,Vikram Desai,vikram.desai922@example.com,Nagpur,Maharashtra,West,2022-02-22,Small Business
+CUST0923,Sanjay Singh,sanjay.singh923@example.com,Jaipur,Rajasthan,North,2024-05-07,Corporate
+CUST0924,Ishita Nair,ishita.nair924@example.com,Mumbai,Maharashtra,West,2025-04-09,Small Business
+CUST0925,Riya Rao,riya.rao925@example.com,Delhi,Delhi,North,2023-12-04,Small Business
+CUST0926,Sneha Desai,sneha.desai926@example.com,Hyderabad,Telangana,South,2024-09-01,Small Business
+CUST0927,Karan Gupta,karan.gupta927@example.com,Jaipur,Rajasthan,North,2022-12-15,Small Business
+CUST0928,Pooja Nadar,pooja.nadar928@example.com,Jaipur,Rajasthan,North,2022-07-19,Corporate
+CUST0929,Rohan Nair,rohan.nair929@example.com,Jaipur,Rajasthan,North,2025-02-18,Consumer
+CUST0930,Vikram Desai,vikram.desai930@example.com,Pune,Maharashtra,West,2023-04-01,Corporate
+CUST0931,Sneha Nair,sneha.nair931@example.com,Jaipur,Rajasthan,North,2024-05-11,Corporate
+CUST0932,Karan Singh,karan.singh932@example.com,Kochi,Kerala,South,2023-08-26,Corporate
+CUST0933,Rahul Iyer,rahul.iyer933@example.com,Mumbai,Maharashtra,West,2025-04-10,Small Business
+CUST0934,Nikhil Patel,nikhil.patel934@example.com,Chennai,Tamil Nadu,South,2023-02-03,Small Business
+CUST0935,Rahul Rao,rahul.rao935@example.com,Kolkata,West Bengal,East,2024-02-21,Small Business
+CUST0936,Kavya Reddy,kavya.reddy936@example.com,Mumbai,Maharashtra,West,2022-11-05,Consumer
+CUST0937,Ananya Mehta,ananya.mehta937@example.com,Bengaluru,Karnataka,South,2025-03-12,Corporate
+CUST0938,Rohan Mehta,rohan.mehta938@example.com,Bhubaneswar,Odisha,East,2023-01-05,Consumer
+CUST0939,Sanjay Mehta,,Kolkata,West Bengal,East,2022-12-29,Corporate
+CUST0940,Aditya Sharma,aditya.sharma940@example.com,Chennai,Tamil Nadu,South,2023-07-15,Consumer
+CUST0941,Priya Joshi,priya.joshi941@example.com,Nagpur,Maharashtra,West,2024-09-29,Consumer
+CUST0942,Rohan Joshi,rohan.joshi942@example.com,Bengaluru,Karnataka,South,2024-05-29,Corporate
+CUST0943,Meera Iyer,meera.iyer943@example.com,Bengaluru,Karnataka,South,2022-01-10,Consumer
+CUST0944,Pooja Kumar,pooja.kumar944@example.com,Bhubaneswar,Odisha,East,2024-02-04,Consumer
+CUST0945,Vikram Das,vikram.das945@example.com,Hyderabad,Telangana,South,2023-01-26,Consumer
+CUST0946,Aarav Desai,aarav.desai946@example.com,Bhubaneswar,Odisha,East,2023-05-25,Consumer
+CUST0947,Karan Singh,karan.singh947@example.com,Nagpur,Maharashtra,West,2022-07-30,Corporate
+CUST0948,Varun Joshi,varun.joshi948@example.com,Jaipur,Rajasthan,North,2022-12-09,Consumer
+CUST0949,Aditya Singh,aditya.singh949@example.com,Jaipur,Rajasthan,North,2024-07-22,Small Business
+CUST0950,Varun Joshi,varun.joshi950@example.com,Hyderabad,Telangana,South,2023-11-23,Corporate
+CUST0951,Rohan Mehta,rohan.mehta951@example.com,Chennai,Tamil Nadu,South,2024-01-06,Consumer
+CUST0952,Priya Verma,priya.verma952@example.com,Bengaluru,Karnataka,South,2022-02-09,Consumer
+CUST0953,Sneha Nair,sneha.nair953@example.com,Nagpur,Maharashtra,West,2023-03-09,Small Business
+CUST0954,Aarav Joshi,aarav.joshi954@example.com,Hyderabad,Telangana,South,2022-12-13,Consumer
+CUST0955,Karan Nair,karan.nair955@example.com,Kolkata,West Bengal,East,2022-03-18,Corporate
+CUST0956,Neha Das,neha.das956@example.com,Hyderabad,Telangana,South,2022-04-10,Small Business
+CUST0957,Aditya Desai,aditya.desai957@example.com,Pune,Maharashtra,West,2022-02-10,Consumer
+CUST0958,Rahul Reddy,rahul.reddy958@example.com,Chennai,Tamil Nadu,South,2024-02-18,Consumer
+CUST0959,Pooja Singh,pooja.singh959@example.com,Chennai,Tamil Nadu,South,2022-11-10,Consumer
+CUST0960,Aarav Singh,aarav.singh960@example.com,Bengaluru,Karnataka,South,2022-07-26,Small Business
+CUST0961,Varun Singh,varun.singh961@example.com,Kochi,Kerala,South,2022-10-08,Corporate
+CUST0962,Rahul Gupta,rahul.gupta962@example.com,Bhubaneswar,Odisha,East,2022-08-30,Corporate
+CUST0963,Rahul Das,rahul.das963@example.com,Pune,Maharashtra,West,2024-10-16,Consumer
+CUST0964,Nikhil Kumar,nikhil.kumar964@example.com,Jaipur,Rajasthan,North,2024-12-07,Consumer
+CUST0965,Karan Nair,karan.nair965@example.com,Bengaluru,Karnataka,South,2023-08-28,Consumer
+CUST0966,Aditya Gupta,aditya.gupta966@example.com,Chennai,Tamil Nadu,South,2023-03-02,Small Business
+CUST0967,Sanjay Mehta,sanjay.mehta967@example.com,Delhi,Delhi,North,2022-01-06,Consumer
+CUST0968,Arjun Verma,arjun.verma968@example.com,Pune,Maharashtra,West,2025-03-21,Small Business
+CUST0969,Sanjay Nadar,sanjay.nadar969@example.com,Pune,Maharashtra,West,2024-11-13,Consumer
+CUST0970,Rahul Verma,rahul.verma970@example.com,Jaipur,Rajasthan,North,2023-04-19,Corporate
+CUST0971,Kavya Singh,kavya.singh971@example.com,Chennai,Tamil Nadu,South,2022-04-13,Consumer
+CUST0972,Priya Rao,priya.rao972@example.com,Mumbai,Maharashtra,West,2023-08-19,Corporate
+CUST0973,Vikram Reddy,vikram.reddy973@example.com,Bhubaneswar,Odisha,East,2022-08-26,Consumer
+CUST0974,Aditya Sharma,,Nagpur,Maharashtra,West,2022-12-16,Corporate
+CUST0975,Karan Verma,karan.verma975@example.com,Chennai,Tamil Nadu,South,2023-07-04,Small Business
+CUST0976,Arjun Mehta,arjun.mehta976@example.com,Lucknow,Uttar Pradesh,North,2023-01-10,Consumer
+CUST0977,Ishita Reddy,ishita.reddy977@example.com,Chennai,Tamil Nadu,South,2023-07-11,Corporate
+CUST0978,Sanjay Das,sanjay.das978@example.com,Bengaluru,Karnataka,South,2022-12-08,Consumer
+CUST0979,Rohan Nair,rohan.nair979@example.com,Bhubaneswar,Odisha,East,2022-05-01,Consumer
+CUST0980,Rahul Reddy,rahul.reddy980@example.com,Kochi,Kerala,South,2024-09-15,Small Business
+CUST0981,Aisha Nadar,aisha.nadar981@example.com,Kochi,Kerala,South,2024-02-17,Corporate
+CUST0982,Nikhil Sharma,nikhil.sharma982@example.com,Kolkata,West Bengal,East,2022-09-25,Corporate
+CUST0983,Sanjay Patel,sanjay.patel983@example.com,Bengaluru,Karnataka,South,2024-06-21,Consumer
+CUST0984,Arjun Singh,arjun.singh984@example.com,Kolkata,West Bengal,East,2023-10-06,Consumer
+CUST0985,Varun Das,varun.das985@example.com,Bhubaneswar,Odisha,East,2025-03-26,Small Business
+CUST0986,Riya Kumar,riya.kumar986@example.com,Kolkata,West Bengal,East,2023-11-24,Small Business
+CUST0987,Varun Nair,varun.nair987@example.com,Bhubaneswar,Odisha,East,2022-07-15,Corporate
+CUST0988,Sneha Iyer,sneha.iyer988@example.com,Lucknow,Uttar Pradesh,North,2024-02-28,Consumer
+CUST0989,Pooja Verma,pooja.verma989@example.com,Kochi,Kerala,South,2022-04-22,Consumer
+CUST0990,Priya Gupta,priya.gupta990@example.com,Chennai,Tamil Nadu,South,2024-10-12,Consumer
+CUST0991,Arjun Das,arjun.das991@example.com,Chennai,Tamil Nadu,South,2023-10-19,Consumer
+CUST0992,Vikram Singh,vikram.singh992@example.com,Mumbai,Maharashtra,West,2024-11-04,Consumer
+CUST0993,Pooja Desai,pooja.desai993@example.com,Bengaluru,Karnataka,South,2024-04-05,Consumer
+CUST0994,Arjun Iyer,arjun.iyer994@example.com,Chennai,Tamil Nadu,South,2025-03-19,Corporate
+CUST0995,Arjun Rao,arjun.rao995@example.com,Chennai,Tamil Nadu,South,2024-07-04,Corporate
+CUST0996,Rahul Iyer,rahul.iyer996@example.com,Bhubaneswar,Odisha,East,2022-02-06,Consumer
+CUST0997,Ishita Reddy,ishita.reddy997@example.com,Mumbai,Maharashtra,West,2025-02-15,Small Business
+CUST0998,Aarav Rao,aarav.rao998@example.com,Pune,Maharashtra,West,2023-09-16,Small Business
+CUST0999,Pooja Kumar,pooja.kumar999@example.com,Kolkata,West Bengal,East,2024-07-23,Corporate
+CUST1000,Karan Rao,karan.rao1000@example.com,Mumbai,Maharashtra,West,2023-04-02,Corporate
